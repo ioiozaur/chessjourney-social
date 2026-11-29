@@ -1,0 +1,83 @@
+{
+  "id": "2026-11-29-defending-by-level",
+  "series": "THE RATING LADDER",
+  "pillar": "Rating ladder",
+  "caption": "Attacking wins games. Defending saves them. What players learn about defence, 400 to 2000. 🛡️\n\nWhich level are you working on? 👇\n\n#chess #chesstok #chessimprovement #learnchess #chesstips",
+  "ig_caption": "Attacking wins games. Defending saves them. Here is what players learn about defence as they climb.\n\nFirst, notice what your opponent's last move attacks. Then count: how many of their pieces attack yours, and how many of yours guard it? Next, put their threats before your own plan. After that, look after the pawns in front of your king, because pawns never move backwards. Higher up, players stop an idea before it becomes a threat, often with one quiet move. At the top, a worse position is not a lost one: strong players swap off attacking pieces and set a problem every move.\n\nWhich level are you working on? 👇\n\n#chess #chessimprovement #learnchess #chesstips #chessrating #chessstrategy #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Your attack wins games, your defence saves them. Defending, from 400 to 2000.",
+    "Slide 2: 400 to 800. See What's Attacked: Before you move, ask: what did their last move attack?",
+    "Slide 3: 800 to 1000. Count Attackers: When a piece is attacked, count attackers and defenders before you decide.",
+    "Slide 4: 1000 to 1200. Threats First: Every move, ask: what do they want to do next?",
+    "Slide 5: 1200 to 1400. Guard Your King: Think twice before moving the pawns in front of your king.",
+    "Slide 6: 1400 to 1700. Stop Their Plan: In calm moments, ask: what would they play if it were their turn?",
+    "Slide 7: 1700 to 2000. Make It Hard: When losing, find the move that asks them the hardest question.",
+    "Slide 8: A Chess Journey poster. Every save counts, even the ones no one sees."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "THE RATING LADDER",
+      "title": "Your attack wins games.",
+      "title2": "Your defence saves them.",
+      "sub": "DEFENDING, FROM 400 TO 2000",
+      "art": "climb",
+      "swipe": "Swipe for each level →"
+    },
+    {
+      "kind": "step",
+      "from": 400,
+      "to": 800,
+      "tag": "SEE WHAT'S ATTACKED",
+      "fix": "Many games here end with a piece left unguarded. Their last move often attacks something.",
+      "habit": "Before you move, ask: what did their last move attack?"
+    },
+    {
+      "kind": "step",
+      "from": 800,
+      "to": 1000,
+      "tag": "COUNT ATTACKERS",
+      "fix": "If two of their pieces attack yours and only one guards it, you lose it. Count both sides.",
+      "habit": "When a piece is attacked, count attackers and defenders before you decide."
+    },
+    {
+      "kind": "step",
+      "from": 1000,
+      "to": 1200,
+      "tag": "THREATS FIRST",
+      "fix": "Your plan can wait. If they threaten mate or a piece, deal with that first.",
+      "habit": "Every move, ask: what do they want to do next?"
+    },
+    {
+      "kind": "step",
+      "from": 1200,
+      "to": 1400,
+      "tag": "GUARD YOUR KING",
+      "fix": "The pawns in front of your castled king are its wall. Once pushed, they can never go back.",
+      "habit": "Think twice before moving the pawns in front of your king."
+    },
+    {
+      "kind": "step",
+      "from": 1400,
+      "to": 1700,
+      "tag": "STOP THEIR PLAN",
+      "fix": "Stronger players stop an idea before it becomes a threat, often with one quiet move.",
+      "habit": "In calm moments, ask: what would they play if it were their turn?"
+    },
+    {
+      "kind": "step",
+      "from": 1700,
+      "to": 2000,
+      "tag": "MAKE IT HARD",
+      "fix": "In a worse position, top players don't give up. They swap off attacking pieces and set problems every move.",
+      "habit": "When losing, find the move that asks them the hardest question."
+    },
+    {
+      "kind": "cta",
+      "title": "Every save counts,",
+      "title2": "even the ones no one sees.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "grid"
+    }
+  ]
+}

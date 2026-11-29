@@ -1,0 +1,102 @@
+{
+  "id": "2026-11-29-evergreen-game",
+  "series": "CHESS HISTORY",
+  "pillar": "Chess history and stories",
+  "caption": "1852. Anderssen gave away his queen, and mated three moves later. Steinitz called it an evergreen. ♟️\n\nWould you have found 19.Rad1? 👇\n\n#chess #chesstok #chesshistory #queensacrifice #learnchess",
+  "ig_caption": "The Evergreen Game, 1852. Adolf Anderssen had White against Jean Dufresne, probably in a friendly game, usually said to be in Berlin.\n\nAnderssen opened with the Evans Gambit, giving a pawn on move 4 to get his pieces out fast. On move 17 he gave a knight to break open the squares near Black's king. Then came the famous quiet move, 19.Rad1: no check, no capture, just a rook joining the attack. Black took a knight and threatened mate, but Anderssen got there first. He gave a rook, then his queen, and mated with a bishop three moves later.\n\nWhen Anderssen died in 1879, Wilhelm Steinitz called the game \"an evergreen in the laurel crown\" of the departed hero. The name stuck. Later players found that Black could have defended on move 19, but the game is still loved.\n\nWould you have found 19.Rad1? 👇\n\n#chess #chesshistory #queensacrifice #evansgambit #checkmate #learnchess #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. He gave away his queen, and mated three moves later. Anderssen v Dufresne, 1852. Board shows the final mate.",
+    "Slide 2: The Evans Gambit. Board after 4.b4: White gives a pawn to get his pieces out fast.",
+    "Slide 3: A knight given. Board after 18...Rg8: White gave a knight on f6 to open up Black's king.",
+    "Slide 4: The quiet move. Board after 19.Rad1: no check, no capture, the rook joins the attack on d7.",
+    "Slide 5: Black's threat. Board after 19...Qxf3: Black takes a knight and threatens mate on g2.",
+    "Slide 6: A rook, then the queen. Board after 21...Kxd7: White gave a rook and his queen to drag the king out.",
+    "Slide 7: Mate. Board after 24.Bxe7 mate: the a3 bishop gives check; the d7 bishop and the f6 pawn cover every escape.",
+    "Slide 8: The name. Steinitz called it an evergreen in 1879. Later players found a defence for Black on move 19.",
+    "Slide 9: A Chess Journey poster. Some games stay green for ever, yours included."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "CHESS HISTORY",
+      "title": "He gave away his queen,",
+      "title2": "and mated three moves later.",
+      "sub": "ANDERSSEN V DUFRESNE · 1852",
+      "art": "board",
+      "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O d3 Qb3 Qf6 e5 Qg6 Re1 Nge7 Ba3 b5 Qxb5 Rb8 Qa4 Bb6 Nbd2 Bb7 Ne4 Qf5 Bxd3 Qh5 Nf6+ gxf6 exf6 Rg8 Rad1 Qxf3 Rxe7+ Nxe7 Qxd7+ Kxd7 Bf5+ Ke8 Bd7+ Kf8 Bxe7#",
+      "swipe": "Swipe →",
+      "movesText": "… 23.Bd7+ Kf8 24.Bxe7#"
+    },
+    {
+      "kind": "board",
+      "title": "The Evans Gambit",
+      "tag": "MOVE 4",
+      "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4",
+      "take": "Adolf Anderssen, White, against Jean Dufresne, probably a friendly game. 4.b4 gives a pawn away.",
+      "edge": "In return, White gains time to build a big centre and get his pieces out fast. It was very popular in the 1800s."
+    },
+    {
+      "kind": "board",
+      "title": "A knight given",
+      "tag": "MOVES 17–18",
+      "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O d3 Qb3 Qf6 e5 Qg6 Re1 Nge7 Ba3 b5 Qxb5 Rb8 Qa4 Bb6 Nbd2 Bb7 Ne4 Qf5 Bxd3 Qh5 Nf6+ gxf6 exf6 Rg8",
+      "take": "17.Nf6+ gave up a knight. After 17...gxf6 18.exf6, the pawns around Black's king are broken.",
+      "edge": "Black's rook on g8 now aims down the g-file at White's king. Both sides are attacking.",
+      "movesText": "… 17.Nf6+ gxf6 18.exf6 Rg8"
+    },
+    {
+      "kind": "board",
+      "title": "The quiet move",
+      "tag": "MOVE 19",
+      "gold": "THE MOVE",
+      "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O d3 Qb3 Qf6 e5 Qg6 Re1 Nge7 Ba3 b5 Qxb5 Rb8 Qa4 Bb6 Nbd2 Bb7 Ne4 Qf5 Bxd3 Qh5 Nf6+ gxf6 exf6 Rg8 Rad1",
+      "take": "19.Rad1! No check, no capture. The rook simply joins the others, aiming at the pawn on d7.",
+      "edge": "Players have argued about this move ever since. Some say a faster win was there, but this one became famous.",
+      "movesText": "… 18...Rg8 19.Rad1!"
+    },
+    {
+      "kind": "board",
+      "title": "Black's threat",
+      "tag": "MOVE 19",
+      "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O d3 Qb3 Qf6 e5 Qg6 Re1 Nge7 Ba3 b5 Qxb5 Rb8 Qa4 Bb6 Nbd2 Bb7 Ne4 Qf5 Bxd3 Qh5 Nf6+ gxf6 exf6 Rg8 Rad1 Qxf3",
+      "take": "19...Qxf3 takes a knight. White cannot take back: the g-pawn is pinned by the rook on g8.",
+      "edge": "Black now threatens 20...Qxg2 mate. White must keep checking, or lose.",
+      "movesText": "… 19.Rad1 Qxf3"
+    },
+    {
+      "kind": "board",
+      "title": "A rook, then the queen",
+      "tag": "MOVES 20–21",
+      "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O d3 Qb3 Qf6 e5 Qg6 Re1 Nge7 Ba3 b5 Qxb5 Rb8 Qa4 Bb6 Nbd2 Bb7 Ne4 Qf5 Bxd3 Qh5 Nf6+ gxf6 exf6 Rg8 Rad1 Qxf3 Rxe7+ Nxe7 Qxd7+ Kxd7",
+      "take": "20.Rxe7+ Nxe7 gives a rook. Then 21.Qxd7+!! gives the queen, and Black must take it.",
+      "edge": "The king is dragged into the open, right in front of White's bishops.",
+      "movesText": "… 20.Rxe7+ Nxe7 21.Qxd7+!! Kxd7"
+    },
+    {
+      "kind": "board",
+      "title": "Mate",
+      "tag": "MOVES 22–24",
+      "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O d3 Qb3 Qf6 e5 Qg6 Re1 Nge7 Ba3 b5 Qxb5 Rb8 Qa4 Bb6 Nbd2 Bb7 Ne4 Qf5 Bxd3 Qh5 Nf6+ gxf6 exf6 Rg8 Rad1 Qxf3 Rxe7+ Nxe7 Qxd7+ Kxd7 Bf5+ Ke8 Bd7+ Kf8 Bxe7#",
+      "take": "22.Bf5+ Ke8 23.Bd7+ Kf8 24.Bxe7 is mate. The bishop from a3 takes the knight with check.",
+      "edge": "The bishop on d7 covers e8. The little pawn on f6, from move 18, guards e7 and covers g7.",
+      "movesText": "… 22.Bf5+ Ke8 23.Bd7+ Kf8 24.Bxe7#"
+    },
+    {
+      "kind": "point",
+      "title": "Why “evergreen”?",
+      "tag": "STEINITZ",
+      "big": "1879",
+      "body": "When Anderssen died in 1879, Wilhelm Steinitz called this game “an evergreen in the laurel crown” of the departed hero. The name stuck.",
+      "note": "Later players found Black had better defences on move 19. The game is still loved.",
+      "labelA": "THE NAME",
+      "labelB": "AND SINCE"
+    },
+    {
+      "kind": "cta",
+      "title": "Some games stay green",
+      "title2": "for ever. Yours too.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "climb"
+    }
+  ]
+}
