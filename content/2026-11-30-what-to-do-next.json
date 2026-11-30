@@ -1,0 +1,67 @@
+{
+  "id": "2026-11-30-what-to-do-next",
+  "series": "PLATEAU FIXES",
+  "pillar": "Plateau fixes",
+  "caption": "Stuck at 1400 and not sure what to do when nothing is happening? Four simple ways to find a plan. ♟️\n\nWhat do you do in quiet positions? 👇\n\n#chess #chesstok #chessstrategy #chessimprovement #learnchess",
+  "ig_caption": "Stuck around 1400? Often the problem isn’t tactics. It’s the quiet moments, when there is nothing to take and no threat to stop, and you don’t know what to do.\n\nFour simple ways to find a plan. Find your worst piece and give it a better square. Play on the side your pawns point to. Look for a weak spot in their position, like a pawn no other pawn can guard, and aim at it. And keep plans short: two or three moves, then look again.\n\nWhat do you do in quiet positions? 👇\n\n#chess #chessstrategy #chessimprovement #learnchess #chesstips #chessrating #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Stuck at 1400? Not sure what to do next? Four ways to find a plan.",
+    "Slide 2: Habit 1. Find your worst piece and give it a better square.",
+    "Slide 3: Habit 2. Play where your pawns point. A pawn chain shows which side to attack.",
+    "Slide 4: Habit 3. Aim at a weak spot, such as a pawn no other pawn can guard.",
+    "Slide 5: Habit 4. Keep plans short: two or three moves, then look again.",
+    "Slide 6: A Chess Journey poster. Every quiet move counts on the climb."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "PLATEAU FIXES",
+      "title": "Stuck at 1400?",
+      "title2": "Not sure what to do next?",
+      "sub": "FOUR WAYS TO FIND A PLAN",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "Find your worst piece",
+      "tag": "HABIT 1",
+      "big": "1",
+      "body": "When nothing is happening, look at each of your pieces. Which one is doing the least? Find it a better square, where it does more.",
+      "note": "A bishop stuck behind its own pawns is a common one."
+    },
+    {
+      "kind": "point",
+      "title": "Play where your pawns point",
+      "tag": "HABIT 2",
+      "big": "2",
+      "body": "A diagonal chain of pawns points to one side of the board. That is usually the side to attack, because your pawns give you more space there.",
+      "note": "Your opponent will often attack on the other side.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "Aim at a weak spot",
+      "tag": "HABIT 3",
+      "big": "3",
+      "body": "Look for a pawn that no other pawn can guard, or a square they can no longer cover with a pawn. Point your pieces at it.",
+      "note": "Two of your pieces against one defender often wins it."
+    },
+    {
+      "kind": "point",
+      "title": "Keep plans short",
+      "tag": "HABIT 4",
+      "big": "4",
+      "body": "A plan doesn’t need ten moves. Pick a goal for the next two or three, play them, then look at the board again.",
+      "note": "Each move, still check their threats first.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "cta",
+      "title": "Every quiet move",
+      "title2": "counts on the climb.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "climb"
+    }
+  ]
+}

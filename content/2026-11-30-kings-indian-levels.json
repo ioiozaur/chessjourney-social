@@ -1,0 +1,76 @@
+{
+  "id": "2026-11-30-kings-indian-levels",
+  "series": "THREE LEVELS",
+  "pillar": "Openings by level",
+  "caption": "The King’s Indian at 800, 1200 and 1600: let White take the centre, then hit back. ♟️\n\nWhat do you play against 1.d4? 👇\n\n#chess #chesstok #chessopenings #kingsindian #learnchess",
+  "ig_caption": "The King’s Indian Defence is Black’s fighting answer to 1.d4. Here it is at three levels.\n\nAt 800: the idea. Black lets White build a big centre with pawns on c4, d4 and e4, puts the bishop on g7 and castles quickly.\nAt 1200: the strike. Black waits for the right moment, then hits the centre with ...e5.\nAt 1600: the race. After d5 the centre is locked. Black’s pawns point to the kingside, so Black attacks there with ...f5. White’s pawns point the other way, so White pushes on the queenside.\n\nBobby Fischer and Garry Kasparov both played it as Black.\n\nWhat do you play against 1.d4? 👇\n\n#chess #chessopenings #kingsindian #learnchess #chesstips #chessstrategy #chessjourney",
+  "alt": [
+    "Slide 1: Cover. The King’s Indian at 800, 1200 and 1600. A chess diagram after 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6.",
+    "Slide 2: Level 800 diagram after 5...O-O. White has a big pawn centre; Black has the bishop on g7 and has castled.",
+    "Slide 3: Level 1200 diagram after 6...e5. Black hits back at the centre with a pawn.",
+    "Slide 4: Level 1600 diagram after 10...f5. The centre is locked and Black attacks on the kingside.",
+    "Slide 5: Bobby Fischer and Garry Kasparov both played the King’s Indian as Black.",
+    "Slide 6: A Chess Journey poster. Every opening you tried is part of your story."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "ONE OPENING, THREE LEVELS",
+      "title": "The King’s Indian",
+      "title2": "at 800, 1200 and 1600.",
+      "sub": "LET THEM TAKE THE CENTRE. THEN HIT BACK.",
+      "art": "board",
+      "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6",
+      "flip": true,
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "At 800: the idea",
+      "tag": "...g6 AND ...Bg7",
+      "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O",
+      "take": "Black doesn’t fight for the centre at once. White gets three pawns side by side on c4, d4 and e4.",
+      "edge": "Black puts the bishop on g7, where it looks down the long diagonal, and castles fast. The king is safe first.",
+      "flip": true,
+      "movesText": "1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O"
+    },
+    {
+      "kind": "board",
+      "title": "At 1200: the strike",
+      "tag": "6...e5",
+      "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5",
+      "take": "Now Black hits back. The pawn on e5 attacks d4 and claims space in the middle.",
+      "edge": "A big centre is strong, but it is also a target. Once your king is safe, challenge it with a pawn.",
+      "flip": true,
+      "movesText": "… 6.Be2 e5"
+    },
+    {
+      "kind": "board",
+      "title": "At 1600: the race",
+      "tag": "10...f5",
+      "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Nd3 f5",
+      "take": "After 8.d5 the centre is locked. Black’s pawns point to the kingside, so Black attacks there with ...f5.",
+      "edge": "White’s pawns point the other way, so White pushes on the queenside. Whoever gets there first usually wins.",
+      "gold": "MAIN LINE",
+      "flip": true,
+      "movesText": "… 7.O-O Nc6 8.d5 Ne7 9.Ne1 Nd7 10.Nd3 f5"
+    },
+    {
+      "kind": "point",
+      "title": "Who played it?",
+      "tag": "A BIT OF HISTORY",
+      "big": "♚",
+      "body": "Bobby Fischer and Garry Kasparov, two world champions, both played the King’s Indian as Black against 1.d4.",
+      "note": "It suits players who like a fight more than a quiet game.",
+      "labelA": "FAMOUS FANS",
+      "labelB": "GOOD FOR"
+    },
+    {
+      "kind": "cta",
+      "title": "Every opening you tried",
+      "title2": "is part of your story.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "spiral"
+    }
+  ]
+}
