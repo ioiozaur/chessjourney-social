@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-01-two-sites-two-numbers",
+  "series": "YOUR RATING GRAPH",
+  "pillar": "Your rating graph",
+  "caption": "Different rating on each chess site? Both can be right. Here's why the numbers don't match. 📈\n\nWhich site do you play on most? 👇\n\n#chess #chesstok #chessrating #learnchess #chessimprovement",
+  "ig_caption": "One number on one site, a different number on another? Both can be right.\n\nA rating isn't a measure of chess on its own. It shows how you score against the other players on that site, at that speed. Different players means a different number.\n\nEach site also uses its own rating maths and starts new players in its own place. Lichess, for example, starts everyone at 1500. So the same level of play can land on different numbers.\n\nThat's why only like with like is worth comparing: the same site and the same speed. And the most useful question isn't which number is bigger. It's whether your own line on one site is rising over the months.\n\nWhich site do you play on most? 👇\n\n#chess #chessrating #learnchess #chessimprovement #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. 1200 here, 1500 there? Both can be right. Why two sites give you two numbers.",
+    "Slide 2: A rating is a comparison. It shows how you score against the players on that site, at that speed.",
+    "Slide 3: Different starting points. Each site has its own rating maths; Lichess starts everyone at 1500.",
+    "Slide 4: Compare like with like. Only compare the same site and the same speed.",
+    "Slide 5: Watch your own line. What matters is whether your line on one site rises over months.",
+    "Slide 6: A Chess Journey poster. Whichever site you play on, every game counted."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "YOUR RATING GRAPH",
+      "title": "1200 here, 1500 there?",
+      "title2": "Both can be right.",
+      "sub": "WHY TWO SITES GIVE YOU TWO NUMBERS",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "A rating is a comparison",
+      "tag": "POINT 1",
+      "big": "1",
+      "body": "A rating doesn't measure your chess on its own. It shows how you score against the other players on that site, at that speed.",
+      "note": "Different players, different number. Same you.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "Different starting points",
+      "tag": "POINT 2",
+      "big": "2",
+      "body": "Each site uses its own rating maths and starts new players in its own place. Lichess, for example, starts everyone at 1500.",
+      "note": "So the same level of play can land on quite different numbers.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "Compare like with like",
+      "tag": "POINT 3",
+      "big": "3",
+      "body": "A blitz number on one site and a rapid number on another tell you almost nothing side by side. Only compare the same site and the same speed.",
+      "note": "Pick one site and one speed as your measuring stick."
+    },
+    {
+      "kind": "point",
+      "title": "Watch your own line",
+      "tag": "POINT 4",
+      "big": "4",
+      "body": "The useful question isn't which number is bigger. It's whether your own line, on one site, is rising over the months.",
+      "note": "Look back three months, not three games."
+    },
+    {
+      "kind": "cta",
+      "title": "Whichever site you play on,",
+      "title2": "every game counted.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "spiral"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-01-gambits-bite-back",
+  "series": "TRAPS AND TRICKS",
+  "pillar": "Traps and tricks",
+  "caption": "Two gambits where grabbing the free pawn ends in checkmate before move ten. ♟️\n\nDo you take gambit pawns, or turn them down? 👇\n\n#chess #chesstok #chesstraps #learnchess #chessopenings",
+  "ig_caption": "Two gambits where the free pawn is the bait, and checkmate comes before move ten.\n\nFrom's Gambit: against Bird's Opening (1.f4), Black gives a pawn with 1...e5. After 2.fxe5 d6 3.exd6 Bxd6, the natural 4.Nc3?? loses at once: 4...Qh4+ 5.g3 Qxg3+ 6.hxg3 Bxg3 is checkmate. The usual move is 4.Nf3, which covers h4.\n\nThe Halosar Trap: in the Blackmar-Diemer Gambit, Black takes a second pawn with 5...Qxd4 and later attacks White's queen with 7...Bg4. White ignores it with 8.Nb5! If Black takes the queen, 8...Bxf3?? 9.Nxc7 is checkmate, because the rook on d1 covers d7 and d8.\n\nThe habit that stops both: before you take something, ask which checks your opponent has next.\n\nDo you take gambit pawns, or turn them down? 👇\n\n#chess #chesstraps #learnchess #chessopenings #gambit #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Grab the pawn, lose the game. A diagram of From's Gambit checkmate with a black bishop on g3.",
+    "Slide 2: From's Gambit diagram after 3...Bxd6. White is a pawn up, but Black's bishop and queen aim at the king.",
+    "Slide 3: Diagram after 6...Bxg3 checkmate. White played 4.Nc3 instead of 4.Nf3 and lost on move six.",
+    "Slide 4: Blackmar-Diemer Gambit diagram after 8.Nb5. White ignores the attack on the queen and aims at c7.",
+    "Slide 5: Diagram after 9.Nxc7 checkmate. Black took the queen and the knight mated on c7.",
+    "Slide 6: The habit. Before you take something, ask which checks your opponent has next.",
+    "Slide 7: A Chess Journey poster. The pawns you grabbed and the traps you fell into are part of the story."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "TRAPS AND TRICKS",
+      "title": "Grab the pawn,",
+      "title2": "lose the game.",
+      "sub": "TWO GAMBITS THAT BITE BACK",
+      "art": "board",
+      "moves": "f4 e5 fxe5 d6 exd6 Bxd6 Nc3 Qh4+ g3 Qxg3+ hxg3 Bxg3#",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "From's Gambit",
+      "tag": "AGAINST 1.f4",
+      "moves": "f4 e5 fxe5 d6 exd6 Bxd6",
+      "take": "Against Bird's Opening (1.f4), Black gives a pawn with 1...e5. White takes, then takes again: 3.exd6 Bxd6.",
+      "edge": "White is a pawn up, but the f-pawn has gone. Black's bishop and queen both aim at the king."
+    },
+    {
+      "kind": "board",
+      "title": "Mate on move six",
+      "tag": "WHITE FALLS",
+      "moves": "f4 e5 fxe5 d6 exd6 Bxd6 Nc3 Qh4+ g3 Qxg3+ hxg3 Bxg3#",
+      "take": "4.Nc3?? looks normal. Then 4...Qh4+ 5.g3 Qxg3+ 6.hxg3 Bxg3 is checkmate.",
+      "edge": "The fix: 4.Nf3. The knight covers h4, so the queen check never comes."
+    },
+    {
+      "kind": "board",
+      "title": "Blackmar-Diemer",
+      "tag": "WHITE GIVES PAWNS",
+      "moves": "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Qxf3 Qxd4 Be3 Qb4 O-O-O Bg4 Nb5",
+      "flip": true,
+      "take": "White gives pawns for fast development. Black grabs a second with 5...Qxd4, then attacks the queen: 7...Bg4.",
+      "edge": "8.Nb5! ignores the attack. The knight now aims at c7, next to Black's king.",
+      "movesText": "1.d4 d5 2.e4 dxe4 3.Nc3 Nf6 4.f3 exf3 … 7.O-O-O Bg4 8.Nb5!"
+    },
+    {
+      "kind": "board",
+      "title": "The Halosar Trap",
+      "tag": "BLACK FALLS",
+      "moves": "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Qxf3 Qxd4 Be3 Qb4 O-O-O Bg4 Nb5 Bxf3 Nxc7#",
+      "flip": true,
+      "take": "8...Bxf3?? takes the queen. 9.Nxc7 is checkmate: the rook on d1 covers d7 and d8.",
+      "edge": "The fix: guard c7 before you grab anything else.",
+      "movesText": "… 5.Qxf3 Qxd4 6.Be3 Qb4 7.O-O-O Bg4 8.Nb5 Bxf3?? 9.Nxc7#"
+    },
+    {
+      "kind": "point",
+      "title": "Before you take, look for checks",
+      "tag": "THE HABIT",
+      "body": "Both traps start with a free pawn. Every grab costs a move, and those moves are the ones that would have kept your king safe.",
+      "note": "Before taking, ask: which checks does my opponent have next?"
+    },
+    {
+      "kind": "cta",
+      "title": "The pawns you grabbed, the traps you fell into,",
+      "title2": "all part of the story.",
+      "sub": "Every game counted, on one print.",
+      "design": "grid"
+    }
+  ]
+}
