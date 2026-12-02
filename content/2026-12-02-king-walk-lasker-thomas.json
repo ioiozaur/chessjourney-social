@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-02-king-walk-lasker-thomas",
+  "series": "CHESS HISTORY",
+  "pillar": "Chess history and stories",
+  "caption": "London, 1912. White gave his queen, and Black's king was chased from g8 all the way to g1. ♟️\n\nHave you ever chased a king this far? 👇\n\n#chess #chesstok #chesshistory #kinghunt #learnchess",
+  "ig_caption": "London, 1912. Edward Lasker had White against George Thomas in a quick casual game at the City of London Chess Club. (This is Edward Lasker, an engineer, not the world champion Emanuel Lasker.)\n\nOn move 11, Lasker gave his queen: 11.Qxh7+!! Black had to take. Then 12.Nxf6+ was a double check, from the knight and the bishop at once, so the king had to move. One check after another, White's knights, pawns, bishop and rook drove Black's king forward, square by square, until it stood on g1, in White's own back row.\n\n18.Kd2 was mate: the king stepped aside and the rook on a1 gave check. Castling queenside would have mated too. Lasker later wrote that castling might have been more spectacular, but the engineer in him chose the simple move.\n\nHave you ever chased a king this far? 👇\n\n#chess #chesshistory #kinghunt #queensacrifice #checkmate #learnchess #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Black's king started on g8 and was mated on g1. Lasker v Thomas, London 1912. Board shows the final mate.",
+    "Slide 2: The queen given. Board after 11.Qxh7+: White gives the queen on h7, and Black must take it.",
+    "Slide 3: Double check. Board after 13...Kg5: knight and bishop check at once, and the king starts to walk.",
+    "Slide 4: Pawns join in. Board after 15...Kf3: two pawn checks push the king into White's half.",
+    "Slide 5: Into the corner. Board after 17...Kg1: a bishop and a rook drive the king to White's back row.",
+    "Slide 6: Mate. Board after 18.Kd2 mate: the king steps aside and the rook on a1 gives check.",
+    "Slide 7: Why not castle? Castling would also have mated. Lasker said the engineer in him chose the simple move.",
+    "Slide 8: A Chess Journey poster. Some journeys are long, every step counts."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "CHESS HISTORY",
+      "title": "His king started on g8.",
+      "title2": "It was mated on g1.",
+      "sub": "E. LASKER V THOMAS · LONDON 1912",
+      "art": "board",
+      "moves": "d4 e6 Nf3 f5 Nc3 Nf6 Bg5 Be7 Bxf6 Bxf6 e4 fxe4 Nxe4 b6 Ne5 O-O Bd3 Bb7 Qh5 Qe7 Qxh7+ Kxh7 Nxf6+ Kh6 Neg4+ Kg5 h4+ Kf4 g3+ Kf3 Be2+ Kg2 Rh2+ Kg1 Kd2#",
+      "swipe": "Swipe →",
+      "movesText": "… 17.Rh2+ Kg1 18.Kd2#"
+    },
+    {
+      "kind": "board",
+      "title": "The queen given",
+      "tag": "MOVE 11",
+      "gold": "THE MOVE",
+      "moves": "d4 e6 Nf3 f5 Nc3 Nf6 Bg5 Be7 Bxf6 Bxf6 e4 fxe4 Nxe4 b6 Ne5 O-O Bd3 Bb7 Qh5 Qe7 Qxh7+",
+      "take": "A quick casual game at the City of London Chess Club, 1912. Edward Lasker plays 11.Qxh7+!!, giving his queen.",
+      "edge": "Black must take it: 11...Kxh7. Now White's knights and bishop are all aimed at the king.",
+      "movesText": "… 10...Qe7 11.Qxh7+!!"
+    },
+    {
+      "kind": "board",
+      "title": "Double check",
+      "tag": "MOVES 12–13",
+      "moves": "d4 e6 Nf3 f5 Nc3 Nf6 Bg5 Be7 Bxf6 Bxf6 e4 fxe4 Nxe4 b6 Ne5 O-O Bd3 Bb7 Qh5 Qe7 Qxh7+ Kxh7 Nxf6+ Kh6 Neg4+ Kg5",
+      "take": "12.Nxf6+ is check from the knight and the bishop on d3 at once. Against two checks, the king must move.",
+      "edge": "13.Neg4+ Kg5. Every square back is covered, so the king can only go forward.",
+      "movesText": "… 12.Nxf6+ Kh6 13.Neg4+ Kg5"
+    },
+    {
+      "kind": "board",
+      "title": "Pawns join in",
+      "tag": "MOVES 14–15",
+      "moves": "d4 e6 Nf3 f5 Nc3 Nf6 Bg5 Be7 Bxf6 Bxf6 e4 fxe4 Nxe4 b6 Ne5 O-O Bd3 Bb7 Qh5 Qe7 Qxh7+ Kxh7 Nxf6+ Kh6 Neg4+ Kg5 h4+ Kf4 g3+ Kf3",
+      "take": "14.h4+ Kf4 15.g3+ Kf3. Even the little pawns give check and push the king on.",
+      "edge": "Black's king is now deep in White's half, with almost no friends nearby.",
+      "movesText": "… 14.h4+ Kf4 15.g3+ Kf3"
+    },
+    {
+      "kind": "board",
+      "title": "Into the corner",
+      "tag": "MOVES 16–17",
+      "moves": "d4 e6 Nf3 f5 Nc3 Nf6 Bg5 Be7 Bxf6 Bxf6 e4 fxe4 Nxe4 b6 Ne5 O-O Bd3 Bb7 Qh5 Qe7 Qxh7+ Kxh7 Nxf6+ Kh6 Neg4+ Kg5 h4+ Kf4 g3+ Kf3 Be2+ Kg2 Rh2+ Kg1",
+      "take": "16.Be2+ Kg2 17.Rh2+ Kg1. The king has walked from g8 to g1, right across the board.",
+      "edge": "It now stands in White's own back row, next to White's king. One move finishes it.",
+      "movesText": "… 16.Be2+ Kg2 17.Rh2+ Kg1"
+    },
+    {
+      "kind": "board",
+      "title": "Mate",
+      "tag": "MOVE 18",
+      "moves": "d4 e6 Nf3 f5 Nc3 Nf6 Bg5 Be7 Bxf6 Bxf6 e4 fxe4 Nxe4 b6 Ne5 O-O Bd3 Bb7 Qh5 Qe7 Qxh7+ Kxh7 Nxf6+ Kh6 Neg4+ Kg5 h4+ Kf4 g3+ Kf3 Be2+ Kg2 Rh2+ Kg1 Kd2#",
+      "take": "18.Kd2 is mate. White's king steps aside, and the rook on a1 gives check along the back row.",
+      "edge": "The rook on h2, the knight on g4 and the bishop on e2 cover every square the king could run to.",
+      "movesText": "… 17...Kg1 18.Kd2#"
+    },
+    {
+      "kind": "point",
+      "title": "Why not castle?",
+      "tag": "LASKER'S CHOICE",
+      "big": "O-O-O",
+      "body": "Castling queenside would also have been mate. Lasker later wrote that castling might have been more spectacular, but the engineer in him chose the simple move.",
+      "note": "This is Edward Lasker, an engineer and strong player, not the world champion Emanuel Lasker.",
+      "labelA": "THE OTHER MATE",
+      "labelB": "WHICH LASKER?"
+    },
+    {
+      "kind": "cta",
+      "title": "Some journeys are long.",
+      "title2": "Every step counts.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "climb"
+    }
+  ]
+}

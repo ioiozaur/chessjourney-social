@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-02-checkmates-by-level",
+  "series": "THE RATING LADDER",
+  "pillar": "Rating ladder",
+  "caption": "Most games end in a pattern you have seen before. The mates players learn, 400 to 2000. ♟️\n\nWhich mate have you given most often? 👇\n\n#chess #chesstok #checkmate #learnchess #chesstips",
+  "ig_caption": "Most checkmates follow a pattern you have seen before. Here are the mates players learn as they climb.\n\nFirst, the weak f7 square: early on, only the king guards it, so a queen and bishop aimed there can end the game fast. Next, the back-rank mate: a king boxed in by its own pawns, with a rook checking along the back row. Then, a queen rarely mates alone; she needs a friend close by. Higher up comes the smothered mate, where a knight mates a king trapped by its own pieces. Then the Greek gift: a bishop given on h7 to open the king up. At the top, players build a net first, taking away the king's squares with quiet moves before the final check.\n\nWhich mate have you given most often? 👇\n\n#chess #checkmate #chessimprovement #learnchess #chesstips #chessrating #chesstactics #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Most mates are patterns you have seen before. Checkmates, from 400 to 2000.",
+    "Slide 2: 400 to 800. The f7 square: early on only the king guards it. Watch any queen and bishop aimed at it.",
+    "Slide 3: 800 to 1000. Back-rank mate: a king boxed in by its own pawns. Give it one square to breathe.",
+    "Slide 4: 1000 to 1200. A queen needs a friend: she rarely mates alone. Bring one more piece first.",
+    "Slide 5: 1200 to 1400. Smothered mate: a knight mates a king trapped by its own pieces.",
+    "Slide 6: 1400 to 1700. The Greek gift: a bishop given on h7, then knight and queen join in.",
+    "Slide 7: 1700 to 2000. Mating nets: take away the king's squares with quiet moves before you check.",
+    "Slide 8: A Chess Journey poster. Every mate you gave is in the line."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "THE RATING LADDER",
+      "title": "Most mates are patterns",
+      "title2": "you have seen before.",
+      "sub": "CHECKMATES, FROM 400 TO 2000",
+      "art": "climb",
+      "swipe": "Swipe for each level →"
+    },
+    {
+      "kind": "step",
+      "from": 400,
+      "to": 800,
+      "tag": "THE F7 SQUARE",
+      "fix": "At the start, only the king guards the pawn on f7 (f2 for White). Many fast mates land there.",
+      "habit": "If their queen and bishop both aim at f7, guard it before anything else."
+    },
+    {
+      "kind": "step",
+      "from": 800,
+      "to": 1000,
+      "tag": "BACK-RANK MATE",
+      "fix": "A castled king behind three pawns can be mated by one rook checking along the back row.",
+      "habit": "When things are calm, give your king one square to breathe, such as h3 or h6."
+    },
+    {
+      "kind": "step",
+      "from": 1000,
+      "to": 1200,
+      "tag": "A QUEEN NEEDS A FRIEND",
+      "fix": "A queen alone can give check after check and never mate. Next to the king, she needs support.",
+      "habit": "Before you check, bring one more piece close to their king."
+    },
+    {
+      "kind": "step",
+      "from": 1200,
+      "to": 1400,
+      "tag": "SMOTHERED MATE",
+      "fix": "A king boxed in by its own pieces can be mated by a single knight. No other piece can do that.",
+      "habit": "When their king is crowded in the corner, look at every knight check."
+    },
+    {
+      "kind": "step",
+      "from": 1400,
+      "to": 1700,
+      "tag": "THE GREEK GIFT",
+      "fix": "A bishop given on h7 (h2 for Black). After the king takes, a knight checks on g5 and the queen comes to h5.",
+      "habit": "Know when it works: a knight ready for g5, a queen ready for h5, no defending knight on f6."
+    },
+    {
+      "kind": "step",
+      "from": 1700,
+      "to": 2000,
+      "tag": "MATING NETS",
+      "fix": "Strong players often mate without a string of checks. They take away the king's squares first, quietly.",
+      "habit": "When attacking, count where their king can run, then cover those squares."
+    },
+    {
+      "kind": "cta",
+      "title": "Every mate you gave",
+      "title2": "is in the line.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "grid"
+    }
+  ]
+}
