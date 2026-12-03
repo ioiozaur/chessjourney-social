@@ -581,5 +581,31 @@
     "reel_post_id": "6b0fccfa80450c459f7b42bd",
     "reel_time": "2026-12-02T17:00:00+00:00",
     "status": "private on TikTok, drafts on Instagram"
+  },
+  {
+    "date": "2026-12-03",
+    "id": "2026-12-03-vienna-levels",
+    "pillar": "Openings by level",
+    "topic": "The Vienna Game at 800/1200/1600: 2.Nc3 guards e4/d5 and keeps f-pawn free; Vienna Gambit 2...Nf6 3.f4 d5 4.fxe5 Nxe4 5.Nf3; 3.Bc4 Nxe4 fork trick 4.Nxe4 d5; Frankenstein-Dracula 4.Qh5 Nd6 5.Bb3 Nc6",
+    "design": "spiral",
+    "zernio_post_id": "6b111db25db806a172dda249",
+    "instagram_post_id": "6b111de05eaa82bfd658f966",
+    "instagram_time": "2026-12-03T19:30:00+00:00",
+    "reel_post_id": "6b111de15eaa82bfd658f970",
+    "reel_time": "2026-12-03T13:00:00+00:00",
+    "status": "private on TikTok, drafts on Instagram"
+  },
+  {
+    "date": "2026-12-03",
+    "id": "2026-12-03-small-repertoire",
+    "pillar": "Plateau fixes",
+    "topic": "New opening every week: pick three (White, v 1.e4, v 1.d4), learn the plan not only moves, when they leave your lines use basics, after a loss learn the one move where you left your plan, give it a few months",
+    "design": "climb",
+    "zernio_post_id": "6b111dba6e1596b993bbac77",
+    "instagram_post_id": "6b111de1d271d39c0e95c369",
+    "instagram_time": "2026-12-03T20:30:00+00:00",
+    "reel_post_id": "6b111de26e1596b993bbad3d",
+    "reel_time": "2026-12-03T17:00:00+00:00",
+    "status": "private on TikTok, drafts on Instagram"
   }
 ]
