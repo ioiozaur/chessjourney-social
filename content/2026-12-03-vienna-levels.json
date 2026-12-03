@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-03-vienna-levels",
+  "series": "THREE LEVELS",
+  "pillar": "Openings by level",
+  "caption": "The Vienna Game at 800, 1200 and 1600: knight first, f-pawn later. ♟️\n\nHave you ever tried 2.Nc3? 👇\n\n#chess #chesstok #chessopenings #viennagame #learnchess",
+  "ig_caption": "The Vienna Game starts 1.e4 e5 2.Nc3: the knight comes out first, and the f-pawn stays free to push later. Here it is at three levels.\n\nAt 800: 2.Nc3 guards e4 and d5, and keeps the f-pawn free to go to f4.\nAt 1200: in the Vienna Gambit, 2...Nf6 3.f4, Black's most trusted answer is to hit back in the centre with 3...d5.\nAt 1600: after 3.Bc4, Black can take on e4. If 4.Nxe4, then 4...d5 attacks the bishop and the knight at once, and Black wins the piece back. The sharp try is 4.Qh5, aiming at f7: 4...Nd6 guards it.\n\nHave you ever tried 2.Nc3? 👇\n\n#chess #chessopenings #viennagame #learnchess #chesstips #chessstrategy #chesstactics #chessjourney",
+  "alt": [
+    "Slide 1: Cover. The Vienna Game at 800, 1200 and 1600. A chess diagram after 1.e4 e5 2.Nc3.",
+    "Slide 2: Level 800 diagram after 2.Nc3. The knight guards e4 and d5 and leaves the f-pawn free.",
+    "Slide 3: Level 1200 diagram after 5.Nf3 in the Vienna Gambit. Black answers 3.f4 with 3...d5.",
+    "Slide 4: Level 1600 diagram after 4...d5, the fork trick. The pawn attacks White's bishop and knight.",
+    "Slide 5: Level 1600 diagram after 5...Nc6. White's 4.Qh5 aims at f7; 4...Nd6 guards it.",
+    "Slide 6: A Chess Journey poster. Every opening you tried is part of your story."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "ONE OPENING, THREE LEVELS",
+      "title": "The Vienna Game",
+      "title2": "at 800, 1200 and 1600.",
+      "sub": "2.Nc3: KNIGHT FIRST, F-PAWN LATER",
+      "art": "board",
+      "moves": "e4 e5 Nc3",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "At 800: the idea",
+      "tag": "2.Nc3",
+      "moves": "e4 e5 Nc3",
+      "take": "Instead of 2.Nf3, the other knight comes out first. It guards the e4 pawn and the d5 square.",
+      "edge": "The f-pawn is still free, so White can push it to f4 later and attack Black's e5 pawn.",
+      "movesText": "1.e4 e5 2.Nc3"
+    },
+    {
+      "kind": "board",
+      "title": "At 1200: the Gambit",
+      "tag": "3.f4",
+      "moves": "e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Nf3",
+      "take": "White pushes the f-pawn at once. Black's most trusted answer is to hit back in the middle with 3...d5.",
+      "edge": "After 4.fxe5 Nxe4 5.Nf3, Black's knight stands well on e4, and White's pawn on e5 gains space.",
+      "movesText": "… 2...Nf6 3.f4 d5 4.fxe5 Nxe4 5.Nf3"
+    },
+    {
+      "kind": "board",
+      "title": "At 1600: the fork trick",
+      "tag": "3...Nxe4",
+      "moves": "e4 e5 Nc3 Nf6 Bc4 Nxe4 Nxe4 d5",
+      "take": "After 3.Bc4, Black gives the knight for the e4 pawn. It looks like a blunder, but it isn't.",
+      "edge": "If 4.Nxe4, then 4...d5 attacks the bishop and the knight at once, and Black wins the piece back.",
+      "gold": "FORK TRICK",
+      "movesText": "… 2...Nf6 3.Bc4 Nxe4 4.Nxe4 d5"
+    },
+    {
+      "kind": "board",
+      "title": "At 1600: the sharp try",
+      "tag": "4.Qh5",
+      "moves": "e4 e5 Nc3 Nf6 Bc4 Nxe4 Qh5 Nd6 Bb3 Nc6",
+      "take": "White's sharper reply is 4.Qh5, threatening Qxf7 mate. 4...Nd6 guards f7 and hits the bishop.",
+      "edge": "After 5.Bb3 Nc6, Black is a pawn up but must defend with care. Players call this the Frankenstein–Dracula line.",
+      "movesText": "… 3...Nxe4 4.Qh5 Nd6 5.Bb3 Nc6"
+    },
+    {
+      "kind": "cta",
+      "title": "Every opening you tried",
+      "title2": "is part of your story.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "spiral"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-03-small-repertoire",
+  "series": "PLATEAU FIXES",
+  "pillar": "Plateau fixes",
+  "caption": "New opening every week? Five ways to build a small set of openings you really know. ♟️\n\nWhat do you play against 1.e4? 👇\n\n#chess #chesstok #chessopenings #chessimprovement #learnchess",
+  "ig_caption": "Trying a new opening every week can keep your rating stuck: you never get to know any of them well.\n\nPick just three: one opening as White, one answer to 1.e4 and one answer to 1.d4. Learn the plan, not only the moves: why each move is played and where your pieces belong. When your opponent leaves your lines, fall back on the basics: centre, develop, castle. After a loss, look up the first move where you left your plan and learn that one move. And give it a few months: one bad loss is not the opening's fault.\n\nWhat do you play against 1.e4? 👇\n\n#chess #chessopenings #chessimprovement #learnchess #chesstips #chessrating #chessstrategy #chessjourney",
+  "alt": [
+    "Slide 1: Cover. New opening every week? Five ways to build a small set of openings.",
+    "Slide 2: Habit 1. Pick just three: one as White, one against 1.e4, one against 1.d4.",
+    "Slide 3: Habit 2. Learn the plan, not only the moves. Know why each move is played.",
+    "Slide 4: Habit 3. When they leave your lines, use the basics: centre, develop, castle.",
+    "Slide 5: Habit 4. After a loss, find where you left your plan and learn that one move.",
+    "Slide 6: Habit 5. Give it a few months. One bad loss is not the opening's fault.",
+    "Slide 7: A Chess Journey poster. Every opening you stuck with shows on the climb."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "PLATEAU FIXES",
+      "title": "New opening",
+      "title2": "every week?",
+      "sub": "FIVE WAYS TO BUILD A SMALL REPERTOIRE",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "Pick just three",
+      "tag": "HABIT 1",
+      "big": "1",
+      "body": "One opening when you are White. One answer to 1.e4. One answer to 1.d4. That covers most of your games.",
+      "note": "Simple is fine. You can add more later."
+    },
+    {
+      "kind": "point",
+      "title": "Learn the plan, not only moves",
+      "tag": "HABIT 2",
+      "big": "2",
+      "body": "Know why each move is played and where your pieces belong. Then a move you've never seen won't throw you.",
+      "note": "Ask: what is this move for?",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "When they leave your lines",
+      "tag": "HABIT 3",
+      "big": "3",
+      "body": "Your opponent won't always play the moves you learned. That's fine. Fall back on the basics: take the centre, bring pieces out, castle.",
+      "note": "And check what their new move attacks."
+    },
+    {
+      "kind": "point",
+      "title": "Fix one move at a time",
+      "tag": "HABIT 4",
+      "big": "4",
+      "body": "After a loss, look at the opening. Find the first move where you left your plan or didn't know what to do. Look it up and learn that one move.",
+      "note": "Small fixes add up over many games."
+    },
+    {
+      "kind": "point",
+      "title": "Give it a few months",
+      "tag": "HABIT 5",
+      "big": "5",
+      "body": "Every opening loses games. One bad loss is not the opening's fault. Stick with your choice long enough to really know it.",
+      "note": "Switching often means always starting again.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "cta",
+      "title": "Every opening you stuck with",
+      "title2": "shows on the climb.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "climb"
+    }
+  ]
+}
