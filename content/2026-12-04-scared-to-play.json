@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-04-scared-to-play",
+  "series": "YOUR RATING GRAPH",
+  "pillar": "Your rating graph",
+  "caption": "Scared to play rated games in case your number drops? Five ways to take the fear out of it. 📈\n\nDoes your rating ever stop you pressing Play? 👇\n\n#chess #chesstok #chessrating #learnchess #chessimprovement",
+  "ig_caption": "Scared to press Play in case your rating drops? You're not the only one.\n\nYour rating is the site's best guess at your level, built from your games. It is meant to move up and down. A dip is the guess adjusting, not a verdict on you.\n\nLose to someone rated well above you and you drop only a few points. Beat them and you gain many. Those games teach the most.\n\nSome sites let you hide ratings during games, so you play the position, not the points. Pick one thing to practise each session and judge the session by that. And try new openings in unrated games first.\n\nDoes your rating ever stop you pressing Play? 👇\n\n#chess #chessrating #learnchess #chessimprovement #chesstips #chessmindset #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Scared to lose points? Read this first. When the number stops you playing.",
+    "Slide 2: A rating is a guess. It is the site's best guess at your level and is meant to move.",
+    "Slide 3: Stronger player, little to lose. Losing to a much higher rating costs few points; winning gains many.",
+    "Slide 4: Hide the number. Some sites let you hide ratings during games, so you play the position.",
+    "Slide 5: Set a goal for your moves. Pick one thing per session and judge the session by that.",
+    "Slide 6: Try new things unrated. Test new openings in unrated games first.",
+    "Slide 7: A Chess Journey poster. The games you were scared to play are the ones that count."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "YOUR RATING GRAPH",
+      "title": "Scared to lose points?",
+      "title2": "Read this first.",
+      "sub": "WHEN THE NUMBER STOPS YOU PLAYING",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "A rating is a guess",
+      "tag": "POINT 1",
+      "big": "1",
+      "body": "Your rating is the site's best guess at your level, built from your games. It is meant to move up and down.",
+      "note": "A dip is the guess adjusting, not a verdict on you.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "Stronger player? Little to lose",
+      "tag": "POINT 2",
+      "big": "2",
+      "body": "Lose to someone rated well above you and you drop only a few points. Beat them and you gain many.",
+      "note": "Never skip a game because their number is higher. Those games teach the most.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "Hide the number",
+      "tag": "POINT 3",
+      "big": "3",
+      "body": "Some sites let you hide ratings during games. With no numbers on screen, you play the position, not the points.",
+      "note": "Look at your rating after the session, not during it."
+    },
+    {
+      "kind": "point",
+      "title": "Set a goal for your moves",
+      "tag": "POINT 4",
+      "big": "4",
+      "body": "Pick one thing for each session: check every capture, or use your clock time well. Judge the session by that, not by the points.",
+      "note": "A good habit lasts longer than a good day."
+    },
+    {
+      "kind": "point",
+      "title": "Try new things unrated",
+      "tag": "POINT 5",
+      "big": "5",
+      "body": "Testing a new opening? Play it in unrated or casual games first. Your rating stays calm while you learn.",
+      "note": "Bring it into rated games once it feels familiar."
+    },
+    {
+      "kind": "cta",
+      "title": "The games you were scared to play",
+      "title2": "are the ones that count.",
+      "sub": "Every game counted, on one print.",
+      "design": "spiral"
+    }
+  ]
+}

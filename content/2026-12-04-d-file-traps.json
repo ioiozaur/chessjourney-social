@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-04-d-file-traps",
+  "series": "TRAPS AND TRICKS",
+  "pillar": "Traps and tricks",
+  "caption": "Two traps where one natural capture opens the d-file and the queen is lost. ♟️\n\nHave you ever lost your queen like this? 👇\n\n#chess #chesstok #chesstraps #learnchess #chessopenings",
+  "ig_caption": "Two traps where one natural move opens the d-file and Black's queen falls.\n\nThe Advance French: after 6.Bd3 cxd4 7.cxd4, White's d4 pawn looks free. The queen on d1 can't defend it, because her own bishop on d3 is in the way. But 7...Nxd4?? 8.Nxd4 Qxd4 9.Bb5+! gives check and uncovers the queen. Black answers the check, and 10.Qxd4 takes the queen. The usual move is 7...Bd7.\n\nThe Magnus Smith Trap, in the Sicilian: White pushes 8.e5. Taking back with 8...dxe5?? opens the d-file between the queens. 9.Bxf7+! forces 9...Kxf7, the king stops guarding d8, and 10.Qxd8 wins the queen. Better is 8...Ng4.\n\nThe habit that stops both: before you take, ask what is lined up behind the piece that moves.\n\nHave you ever lost your queen like this? 👇\n\n#chess #chesstraps #learnchess #chessopenings #frenchdefence #sicilian #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Free pawn in the middle? Check the d-file first. A diagram of the Advance French trap after 9.Bb5 check.",
+    "Slide 2: Advance French diagram after 7.cxd4. Black's knight and queen hit d4; White's bishop on d3 blocks the queen.",
+    "Slide 3: Diagram after 9.Bb5 check. The bishop gives check and uncovers White's queen, which takes Black's queen next.",
+    "Slide 4: Sicilian diagram after 8.e5. White's pawn attacks the knight on f6 and the pawn on d6.",
+    "Slide 5: The Magnus Smith Trap. Diagram after 10.Qxd8: Black took on e5, the bishop check pulled the king away, the queen fell.",
+    "Slide 6: The habit. Before you take, ask what is lined up behind the piece that moves.",
+    "Slide 7: A Chess Journey poster. The traps you fell into once, you never fall for twice."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "TRAPS AND TRICKS",
+      "title": "Free pawn in the middle?",
+      "title2": "Check the d-file first.",
+      "sub": "TWO TRAPS WHERE BLACK'S QUEEN FALLS",
+      "art": "board",
+      "moves": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4 Nxd4 Nxd4 Qxd4 Bb5+",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "Advance French",
+      "tag": "THE BAIT",
+      "moves": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4",
+      "flip": true,
+      "take": "Black's knight and queen both hit White's pawn on d4. White's queen can't help: her own bishop on d3 is in the way.",
+      "edge": "So 7...Nxd4 looks like a free pawn.",
+      "movesText": "1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6 6.Bd3 cxd4 7.cxd4"
+    },
+    {
+      "kind": "board",
+      "title": "The bishop moves",
+      "tag": "BLACK FALLS",
+      "moves": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4 Nxd4 Nxd4 Qxd4 Bb5+",
+      "flip": true,
+      "take": "7...Nxd4?? 8.Nxd4 Qxd4 9.Bb5+! The bishop gives check and uncovers White's queen. Black answers the check, then 10.Qxd4.",
+      "edge": "The fix: 7...Bd7 first. Then that bishop check can always be blocked.",
+      "movesText": "… 7.cxd4 Nxd4?? 8.Nxd4 Qxd4 9.Bb5+!"
+    },
+    {
+      "kind": "board",
+      "title": "Sicilian, 8.e5",
+      "tag": "THE BAIT",
+      "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bc4 g6 Nxc6 bxc6 e5",
+      "flip": true,
+      "take": "White pushes 8.e5, hitting the knight on f6 and the pawn on d6.",
+      "edge": "Taking back with 8...dxe5 looks natural. But it opens the d-file between the two queens.",
+      "movesText": "1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 Nc6 6.Bc4 g6 7.Nxc6 bxc6 8.e5"
+    },
+    {
+      "kind": "board",
+      "title": "Magnus Smith Trap",
+      "tag": "BLACK FALLS",
+      "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bc4 g6 Nxc6 bxc6 e5 dxe5 Bxf7+ Kxf7 Qxd8",
+      "flip": true,
+      "take": "8...dxe5?? 9.Bxf7+! Black must take: 9...Kxf7. The king no longer guards d8, and 10.Qxd8 wins the queen.",
+      "edge": "The fix: 8...Ng4. The knight steps away and the d-file stays closed.",
+      "movesText": "… 8.e5 dxe5?? 9.Bxf7+! Kxf7 10.Qxd8"
+    },
+    {
+      "kind": "point",
+      "title": "Look behind the piece",
+      "tag": "THE HABIT",
+      "body": "In both traps the d-file looked harmless. One capture or one check opened it, and the queen was hit from far away.",
+      "note": "Before you take, ask: what is lined up behind the piece that moves?"
+    },
+    {
+      "kind": "cta",
+      "title": "The traps you fell into once,",
+      "title2": "you never fall for twice.",
+      "sub": "Every game counted, on one print.",
+      "design": "grid"
+    }
+  ]
+}
