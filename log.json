@@ -633,5 +633,31 @@
     "reel_post_id": "6b126fb12c9af432ecda54e2",
     "reel_time": "2026-12-04T17:00:00+00:00",
     "status": "private on TikTok, drafts on Instagram"
+  },
+  {
+    "date": "2026-12-05",
+    "id": "2026-12-05-why-elo",
+    "pillar": "Chess history and stories",
+    "topic": "Why it's called Elo: Arpad Elo (b. Hungary 1903, to US 1913, physics at Marquette 1926-1969); Harkness system from 1950; USCF approved Elo's system 1960; FIDE adopted 1970; rating predicts results; Glicko (Mark Glickman, 1995) used by many sites today",
+    "design": "climb",
+    "zernio_post_id": "6b13c0c1d69222562ebce7b6",
+    "instagram_post_id": "6b13c0e4d69222562ebce855",
+    "instagram_time": "2026-12-05T19:30:00+00:00",
+    "reel_post_id": "6b13c0e51f59262a1f099251",
+    "reel_time": "2026-12-05T13:00:00+00:00",
+    "status": "private on TikTok, drafts on Instagram"
+  },
+  {
+    "date": "2026-12-05",
+    "id": "2026-12-05-review-by-level",
+    "pillar": "Rating ladder",
+    "topic": "Reviewing your games by level 400-2000: first free piece, the turning point, you first then computer, review wins too, the plan not the move, mistakes that come back across many games",
+    "design": "grid",
+    "zernio_post_id": "6b13c0aee5e4f1975ea1f017",
+    "instagram_post_id": "6b13c0e41f59262a1f099246",
+    "instagram_time": "2026-12-05T20:30:00+00:00",
+    "reel_post_id": "6b13c0e5d69222562ebce863",
+    "reel_time": "2026-12-05T17:00:00+00:00",
+    "status": "private on TikTok, drafts on Instagram"
   }
 ]
