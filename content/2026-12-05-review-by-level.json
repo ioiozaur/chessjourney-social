@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-05-review-by-level",
+  "series": "THE RATING LADDER",
+  "pillar": "Rating ladder",
+  "caption": "Just lost a game? What to look for when you go back over it, from 400 to 2000. ♟️\n\nDo you look back at your games, or play the next one? 👇\n\n#chess #chesstok #learnchess #chessimprovement #chesstips",
+  "ig_caption": "Just lost a game? Going back over it is how most players climb. What you look for changes as you get better.\n\nAt first, find the first piece you lost for free, and why. Next, find the move where the game turned. Then, go through the game on your own before you switch on the computer, and note what you were thinking. Higher up, look at your wins too: they hide mistakes the other player missed. Then ask which plan went wrong, not just which move. At the top, look across many games for the mistakes that keep coming back, and work on the biggest one.\n\nDo you look back at your games, or play the next one? 👇\n\n#chess #learnchess #chessimprovement #chesstips #chessrating #chessstudy #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Just lost a game? Here's what to look for. Going back over your games, 400 to 2000.",
+    "Slide 2: 400 to 800. Find the first piece you lost for free, and why it was unguarded.",
+    "Slide 3: 800 to 1000. Find the one move where the game turned, and what you missed.",
+    "Slide 4: 1000 to 1200. Go through the game yourself before the computer. Note what you thought.",
+    "Slide 5: 1200 to 1400. Look at your wins too. They hide mistakes the other player missed.",
+    "Slide 6: 1400 to 1700. Ask which plan went wrong, not only which move.",
+    "Slide 7: 1700 to 2000. Look across many games for the mistake that keeps coming back.",
+    "Slide 8: A Chess Journey poster. Every game you looked back on is in the line."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "THE RATING LADDER",
+      "title": "Just lost a game?",
+      "title2": "Here's what to look for.",
+      "sub": "GOING BACK OVER YOUR GAMES, 400 TO 2000",
+      "art": "climb",
+      "swipe": "Swipe for each level →"
+    },
+    {
+      "kind": "step",
+      "from": 400,
+      "to": 800,
+      "tag": "THE FREE PIECE",
+      "fix": "Most games at this level are decided by a piece left unguarded and taken for nothing.",
+      "habit": "After each game, find the first piece you lost for free and ask why it was left alone."
+    },
+    {
+      "kind": "step",
+      "from": 800,
+      "to": 1000,
+      "tag": "THE TURNING POINT",
+      "fix": "A game rarely goes wrong everywhere. Usually one move turns it.",
+      "habit": "Find that one move. Ask what you missed, not what went wrong after it."
+    },
+    {
+      "kind": "step",
+      "from": 1000,
+      "to": 1200,
+      "tag": "YOU FIRST, COMPUTER LATER",
+      "fix": "Switching on the computer straight away shows the answer but skips the thinking.",
+      "habit": "Go through the game on your own first and note what you thought. Then check."
+    },
+    {
+      "kind": "step",
+      "from": 1200,
+      "to": 1400,
+      "tag": "YOUR WINS TOO",
+      "fix": "A win can hide mistakes, because the other player missed them as well.",
+      "habit": "Look back at one win a week. Find a move they could have punished."
+    },
+    {
+      "kind": "step",
+      "from": 1400,
+      "to": 1700,
+      "tag": "THE PLAN, NOT THE MOVE",
+      "fix": "Often no single move lost. The idea behind your moves was wrong.",
+      "habit": "Write one sentence: what were you trying to do, and what should you have done?"
+    },
+    {
+      "kind": "step",
+      "from": 1700,
+      "to": 2000,
+      "tag": "MISTAKES THAT COME BACK",
+      "fix": "Across many games, the same kinds of mistakes return: low on time, one opening, one kind of position.",
+      "habit": "Keep a short list of why you lose. Work on the top line first."
+    },
+    {
+      "kind": "cta",
+      "title": "Every game you looked back on",
+      "title2": "is in the line.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "grid"
+    }
+  ]
+}

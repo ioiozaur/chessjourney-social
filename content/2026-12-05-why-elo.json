@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-05-why-elo",
+  "series": "CHESS HISTORY",
+  "pillar": "Chess history and stories",
+  "caption": "Everyone says \"Elo\", but it isn't short for anything. It's a man's name. Here's where your rating came from. 📜\n\nDid you know Elo was a person? 👇\n\n#chess #chesstok #chesshistory #chessrating #learnchess",
+  "ig_caption": "Everyone says \"Elo\". It isn't short for anything: it's a man's name.\n\nArpad Elo was born in Hungary in 1903 and moved to the United States as a boy, in 1913. He taught physics at Marquette University in Milwaukee from 1926 until 1969, and he was a keen chess player.\n\nFrom 1950 the US Chess Federation rated players with a system made by Kenneth Harkness. Elo built a better one, and the federation approved it in 1960. In 1970 FIDE, the world chess body, agreed to use it too.\n\nThe big idea: a rating predicts results. Beat someone rated far above you and you gain a lot. Lose to them and you lose little.\n\nMany online sites now use newer systems such as Glicko, made by Mark Glickman in 1995 and built on the same idea. Players still call it \"Elo\".\n\nDid you know Elo was a person? 👇\n\n#chess #chesshistory #chessrating #learnchess #elo #chessfacts #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Why is it called Elo? It's a person's name. Where your chess rating came from.",
+    "Slide 2: A physics teacher. Arpad Elo, born in Hungary in 1903, taught physics in Milwaukee from 1926 to 1969.",
+    "Slide 3: Before Elo. From 1950 the US Chess Federation used a rating system made by Kenneth Harkness.",
+    "Slide 4: 1960. The US Chess Federation approved Elo's new rating system.",
+    "Slide 5: 1970. FIDE, the world chess body, agreed to use Elo's system too.",
+    "Slide 6: The big idea. A rating predicts results: beating a much stronger player gains you more.",
+    "Slide 7: Today. Many sites use newer systems such as Glicko, from 1995, built on Elo's idea.",
+    "Slide 8: A Chess Journey poster. He turned results into a number; we turn your numbers into a picture."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "CHESS HISTORY",
+      "title": "Why is it called Elo?",
+      "title2": "It's a person's name.",
+      "sub": "WHERE YOUR CHESS RATING CAME FROM",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "A physics teacher",
+      "tag": "THE MAN",
+      "big": "1903",
+      "body": "Arpad Elo was born in Hungary in 1903 and moved to the United States as a boy. He taught physics at Marquette University in Milwaukee from 1926 to 1969.",
+      "note": "He was also a keen chess player, which is how the story starts.",
+      "labelA": "WHO",
+      "labelB": "ALSO"
+    },
+    {
+      "kind": "point",
+      "title": "Before Elo",
+      "tag": "BEFORE",
+      "big": "1950",
+      "body": "From 1950 the US Chess Federation rated its players with a system made by Kenneth Harkness.",
+      "note": "Elo studied it and built a better one, using Harkness's own data.",
+      "labelA": "WHAT",
+      "labelB": "THEN"
+    },
+    {
+      "kind": "point",
+      "title": "America says yes",
+      "tag": "AMERICA",
+      "big": "1960",
+      "body": "In 1960 the US Chess Federation approved Elo's new rating system in place of the old one.",
+      "note": "Players had a number that moved after every rated game.",
+      "labelA": "WHAT",
+      "labelB": "SO"
+    },
+    {
+      "kind": "point",
+      "title": "The world says yes",
+      "tag": "THE WORLD",
+      "big": "1970",
+      "body": "In 1970 FIDE, the body that runs world chess, agreed to use Elo's system for its own ratings.",
+      "note": "That is why \"Elo\" became the word for a chess rating everywhere.",
+      "labelA": "WHAT",
+      "labelB": "SO"
+    },
+    {
+      "kind": "point",
+      "title": "The big idea",
+      "tag": "HOW IT WORKS",
+      "big": "+ / −",
+      "body": "A rating predicts results. Beat someone rated far above you and you gain a lot. Lose to them and you lose little.",
+      "note": "Your number moves by how surprising each result was.",
+      "labelA": "IDEA",
+      "labelB": "SO"
+    },
+    {
+      "kind": "point",
+      "title": "Still his idea today",
+      "tag": "TODAY",
+      "big": "1995",
+      "body": "Many online sites now use newer systems such as Glicko, made by Mark Glickman in 1995 and built on Elo's idea.",
+      "note": "Players still call their rating \"Elo\".",
+      "labelA": "NOW",
+      "labelB": "AND"
+    },
+    {
+      "kind": "cta",
+      "title": "He turned results into a number.",
+      "title2": "We turn your numbers into a picture.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "climb"
+    }
+  ]
+}
