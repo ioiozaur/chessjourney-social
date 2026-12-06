@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-06-english-levels",
+  "series": "THREE LEVELS",
+  "pillar": "Openings by level",
+  "caption": "The English Opening at 800, 1200 and 1600: start with the c-pawn and fight for the centre from the side. ♟️\n\nHave you ever opened 1.c4? 👇\n\n#chess #chesstok #chessopenings #englishopening #learnchess",
+  "ig_caption": "The English Opening starts 1.c4. Instead of a centre pawn, White pushes the c-pawn and fights for the middle from the side. Here it is at three levels.\n\nAt 800: 1.c4 controls the d5 square. Follow up with Nc3, g3 and Bg2: the same simple set-up works against almost anything.\nAt 1200: if Black answers 1...e5, White is playing a Sicilian with the colours swapped and one extra move. The bishop on g2 looks down the long diagonal, and the plan is a3 and b4-b5 to chase Black's knight from c6.\nAt 1600: the Botvinnik System puts pawns on c4 and e4 to hold d5 tight, with the knight on e2 so the f-pawn can still push to f4.\n\nThe name comes from Howard Staunton, the leading English player of his day, who played 1.c4 in his 1843 match against the French player Saint-Amant.\n\nHave you ever opened 1.c4? 👇\n\n#chess #chessopenings #englishopening #learnchess #chesstips #chessstrategy #chesshistory #chessjourney",
+  "alt": [
+    "Slide 1: Cover. The English Opening at 800, 1200 and 1600. A chess diagram after 1.c4.",
+    "Slide 2: Level 800 diagram after 1.c4. The c-pawn controls d5; follow up with Nc3, g3 and Bg2.",
+    "Slide 3: Level 1200 diagram after 7...Be7. Against 1...e5, a reversed Sicilian; plan a3 and b4-b5.",
+    "Slide 4: Level 1600 diagram after 6.Nge2, the Botvinnik System. Pawns on c4 and e4 hold d5.",
+    "Slide 5: Why English? Named after Howard Staunton, who played 1.c4 against Saint-Amant in 1843.",
+    "Slide 6: A Chess Journey poster. Every opening you tried is part of the climb."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "ONE OPENING, THREE LEVELS",
+      "title": "The English Opening",
+      "title2": "at 800, 1200 and 1600.",
+      "sub": "1.c4: THE CENTRE FROM THE SIDE",
+      "art": "board",
+      "moves": "c4",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "At 800: the idea",
+      "tag": "1.c4",
+      "moves": "c4",
+      "take": "White starts with the c-pawn, not a centre pawn. It still fights for the middle by controlling the d5 square.",
+      "edge": "Then play Nc3, g3 and Bg2. The same simple set-up works against almost anything Black does.",
+      "movesText": "1.c4"
+    },
+    {
+      "kind": "board",
+      "title": "At 1200: a Sicilian, reversed",
+      "tag": "1...e5",
+      "moves": "c4 e5 Nc3 Nf6 Nf3 Nc6 g3 d5 cxd5 Nxd5 Bg2 Nb6 O-O Be7",
+      "take": "Against 1...e5, White plays a Sicilian with the colours swapped, and one extra move.",
+      "edge": "The bishop on g2 looks down the long diagonal. The plan: a3, then b4 and b5 to chase the knight from c6.",
+      "movesText": "… 1...e5 2.Nc3 Nf6 3.Nf3 Nc6 4.g3 d5 5.cxd5 Nxd5 6.Bg2 Nb6 7.O-O Be7"
+    },
+    {
+      "kind": "board",
+      "title": "At 1600: grip d5",
+      "tag": "5.e4",
+      "moves": "c4 e5 Nc3 Nc6 g3 g6 Bg2 Bg7 e4 d6 Nge2",
+      "take": "Pawns on c4 and e4 hold the d5 square tight, so Black's pieces can't settle there.",
+      "edge": "The knight goes to e2, not f3, so the f-pawn stays free to push to f4 later.",
+      "gold": "BOTVINNIK SYSTEM",
+      "movesText": "… 1...e5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.e4 d6 6.Nge2"
+    },
+    {
+      "kind": "point",
+      "title": "Why is it called English?",
+      "tag": "THE NAME",
+      "big": "1843",
+      "body": "It is named after Howard Staunton, the leading English player of his day. He played 1.c4 in his 1843 match against the French player Saint-Amant.",
+      "note": "So the name comes from one player, not from a style.",
+      "labelA": "WHO",
+      "labelB": "SO"
+    },
+    {
+      "kind": "cta",
+      "title": "Every opening you tried",
+      "title2": "is part of the climb.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "spiral"
+    }
+  ]
+}

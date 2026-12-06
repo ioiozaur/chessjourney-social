@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-06-loose-pieces",
+  "series": "PLATEAU FIXES",
+  "pillar": "Plateau fixes",
+  "caption": "Stuck around 1100? Pieces with no guard are the easiest ones to lose. Five habits to keep them safe. ♟️\n\nWhich piece do you lose most often? 👇\n\n#chess #chesstok #chessimprovement #chesstips #learnchess",
+  "ig_caption": "Stuck around 1100? Look at your loose pieces.\n\nA loose piece is one that no other piece of yours guards. If it is attacked, nothing can take back, so it is an easy target.\n\nFive habits:\n1. Before every move, check each of your pieces. Is it guarded? If not, it is loose.\n2. Forks love loose pieces. If both targets are guarded, a fork may only be a trade. If one is loose, you can lose it.\n3. Watch the edges: knights, bishops and pawns far from the rest of your army often have no guard.\n4. When you spot one, guard it, swap it off or move it to a safe square, before they attack it.\n5. Hunt theirs too. A move that hits a loose piece and threatens something else at once can win material.\n\nWhich piece do you lose most often? 👇\n\n#chess #chessimprovement #chesstips #learnchess #chesstactics #chessrating #chessstrategy #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Stuck at 1100? Watch your loose pieces. Five habits that save pieces.",
+    "Slide 2: What is a loose piece? One that no other piece of yours guards.",
+    "Slide 3: Habit 1. Check every piece before you move: is it guarded?",
+    "Slide 4: Habit 2. Forks love loose pieces. A guarded target may only mean a trade.",
+    "Slide 5: Habit 3. Watch the edges. Pieces far from your army often have no guard.",
+    "Slide 6: Habit 4. Guard it, swap it or move it, before they attack it.",
+    "Slide 7: Habit 5. Hunt their loose pieces with moves that threaten two things.",
+    "Slide 8: A Chess Journey poster. Fewer loose pieces, a steadier climb."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "PLATEAU FIXES",
+      "title": "Stuck at 1100?",
+      "title2": "Watch your loose pieces.",
+      "sub": "FIVE HABITS THAT SAVE PIECES",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "What is a loose piece?",
+      "tag": "FIRST",
+      "big": "?",
+      "body": "A loose piece is one that no other piece of yours guards. If it is attacked, nothing can take back.",
+      "note": "That makes it the easiest thing on the board to win.",
+      "labelA": "WHAT",
+      "labelB": "SO"
+    },
+    {
+      "kind": "point",
+      "title": "Check every piece",
+      "tag": "HABIT 1",
+      "big": "1",
+      "body": "Before you move, look at each of your pieces. Is it guarded by a pawn or another piece? If not, it is loose.",
+      "note": "A few seconds a move can save a whole game."
+    },
+    {
+      "kind": "point",
+      "title": "Forks love loose pieces",
+      "tag": "HABIT 2",
+      "big": "2",
+      "body": "A fork is one piece attacking two at once. If both targets are guarded, it may only be a trade. If one is loose, you can lose it.",
+      "note": "Guarded pieces make forks far less scary."
+    },
+    {
+      "kind": "point",
+      "title": "Watch the edges",
+      "tag": "HABIT 3",
+      "big": "3",
+      "body": "Knights and bishops on the side of the board, and pawns that have run ahead, often end up with no guard.",
+      "note": "Look hardest at pieces far from the rest of your army."
+    },
+    {
+      "kind": "point",
+      "title": "Guard, swap or move it",
+      "tag": "HABIT 4",
+      "big": "4",
+      "body": "When you spot a loose piece, give it a guard, swap it off, or put it on a safe square.",
+      "note": "Do it before they attack it, not after."
+    },
+    {
+      "kind": "point",
+      "title": "Hunt theirs too",
+      "tag": "HABIT 5",
+      "big": "5",
+      "body": "Look for your opponent's loose pieces. A move that hits one and threatens something else at the same time can win material.",
+      "note": "Checks that also hit a loose piece are worth a look first."
+    },
+    {
+      "kind": "cta",
+      "title": "Fewer loose pieces,",
+      "title2": "a steadier climb.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "climb"
+    }
+  ]
+}
