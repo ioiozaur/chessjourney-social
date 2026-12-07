@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-07-dutch-pawn-trap",
+  "series": "TRAPS AND TRICKS",
+  "pillar": "Traps and tricks",
+  "caption": "Black chases a bishop with three pawns, and the king pays for it in eight moves. ♟️\n\nHave you ever pushed one pawn too many? 👇\n\n#chess #chesstok #chesstraps #learnchess #dutchdefence",
+  "ig_caption": "An old Dutch Defence trap: Black chases a bishop with pawns, and the king is mated in eight moves.\n\n1.d4 f5 2.Bg5 h6 3.Bf4 g5 4.Bg3 f4 5.e3. The bishop is hit, but now White's queen threatens Qh5, checkmate. 5...h5 stops that. 6.Bd3 aims at g6, so Black guards it with 6...Rh6.\n\nThen 7.Qxh5+! White gives up the queen. 7...Rxh5 takes it, the rook leaves h6, and 8.Bg6 is checkmate.\n\nThe lesson: pawns can't move backwards. Every pawn that leaves your king opens a line towards it. Against 2.Bg5, the usual replies are 2...g6 or 2...Nf6.\n\nHave you ever pushed one pawn too many? 👇\n\n#chess #chesstraps #learnchess #chessopenings #dutchdefence #chesstips #checkmate #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Pushing pawns at a bishop? Watch your king. A diagram of the final checkmate with White's bishop on g6.",
+    "Slide 2: Diagram after 4.Bg3. Black has chased the bishop with three pawns near the king.",
+    "Slide 3: Diagram after 5.e3. White's queen now threatens checkmate on h5.",
+    "Slide 4: Diagram after 6...Rh6. The h-pawn blocks the queen; the rook guards g6 against the bishop.",
+    "Slide 5: Diagram after 7...Rxh5. White gave up the queen; the rook has left h6 and g6 is unguarded.",
+    "Slide 6: Diagram after 8.Bg6, checkmate. The king is boxed in and nothing can take the bishop.",
+    "Slide 7: The habit. Pawns can't move back. Against 2.Bg5, play 2...g6 or 2...Nf6.",
+    "Slide 8: A Chess Journey poster. The games you lose fast still teach the longest."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "TRAPS AND TRICKS",
+      "title": "Pushing pawns at a bishop?",
+      "title2": "Watch your king.",
+      "sub": "AN OLD DUTCH DEFENCE TRAP",
+      "art": "board",
+      "moves": "d4 f5 Bg5 h6 Bf4 g5 Bg3 f4 e3 h5 Bd3 Rh6 Qxh5+ Rxh5 Bg6#",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "Chasing the bishop",
+      "tag": "THE BAIT",
+      "moves": "d4 f5 Bg5 h6 Bf4 g5 Bg3",
+      "take": "After 1.d4 f5 2.Bg5, Black chases the bishop: 2...h6 3.Bf4 g5 4.Bg3. It feels like Black is gaining time.",
+      "edge": "But three pawns in front of Black's king have now moved."
+    },
+    {
+      "kind": "board",
+      "title": "One push too many",
+      "tag": "THE THREAT",
+      "moves": "d4 f5 Bg5 h6 Bf4 g5 Bg3 f4 e3",
+      "take": "4...f4 hits the bishop again. White replies 5.e3, which opens a path for the queen to h5.",
+      "edge": "The threat is Qh5, checkmate. The line from h5 to Black's king is empty."
+    },
+    {
+      "kind": "board",
+      "title": "Black defends",
+      "tag": "THE DEFENCE",
+      "moves": "d4 f5 Bg5 h6 Bf4 g5 Bg3 f4 e3 h5 Bd3 Rh6",
+      "take": "5...h5 stops the queen. 6.Bd3 aims at g6, where a bishop check would be mate.",
+      "edge": "So 6...Rh6. The rook guards g6. Black looks safe."
+    },
+    {
+      "kind": "board",
+      "title": "The sacrifice",
+      "tag": "WHITE STRIKES",
+      "gold": "QUEEN GIVEN",
+      "moves": "d4 f5 Bg5 h6 Bf4 g5 Bg3 f4 e3 h5 Bd3 Rh6 Qxh5+ Rxh5",
+      "take": "7.Qxh5+! White gives up the queen with check. Black takes it: 7...Rxh5.",
+      "edge": "But the rook has left h6. Now nothing guards g6."
+    },
+    {
+      "kind": "board",
+      "title": "Checkmate",
+      "tag": "8 MOVES",
+      "moves": "d4 f5 Bg5 h6 Bf4 g5 Bg3 f4 e3 h5 Bd3 Rh6 Qxh5+ Rxh5 Bg6#",
+      "take": "8.Bg6, checkmate. The king is boxed in by its own pieces, and nothing can take the bishop.",
+      "edge": "White was a queen down, but Black's pawns had left the king open.",
+      "gold": "CHECKMATE"
+    },
+    {
+      "kind": "point",
+      "title": "Pawns can't move back",
+      "tag": "THE HABIT",
+      "body": "Every pawn that leaves your king opens a line towards it. Here three pawns moved to chase one bishop, and the king was left open.",
+      "note": "Against 2.Bg5, the usual replies are 2...g6 or 2...Nf6. Develop before you chase."
+    },
+    {
+      "kind": "cta",
+      "title": "The games you lose fast",
+      "title2": "still teach the longest.",
+      "sub": "Every game counted, on one print.",
+      "design": "grid"
+    }
+  ]
+}

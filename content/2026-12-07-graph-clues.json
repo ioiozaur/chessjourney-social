@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-07-graph-clues",
+  "series": "YOUR RATING GRAPH",
+  "pillar": "Your rating graph",
+  "caption": "Your past games hold clues the rating number hides. Five things to check in your own history. 📈\n\nWhich of these will you check first? 👇\n\n#chess #chesstok #chessrating #learnchess #chessimprovement",
+  "ig_caption": "Your rating is one number. Your game history is full of clues.\n\nWhen do you lose? If losses bunch up late at night, stop earlier.\n\nHow long are your sessions? If your last games go worse than your first, set a limit before you start.\n\nWhite or Black? A big gap between your results with each colour shows which openings need work.\n\nWhich openings? Some sites can show your results by opening. Start with the one you lose most.\n\nWho do you beat? Wins against higher-rated players can show you're improving before the number does.\n\nWhich of these will you check first? 👇\n\n#chess #chessrating #learnchess #chessimprovement #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Your game history is full of clues. Five things to check in your own games.",
+    "Slide 2: When do you lose? If losses bunch up late at night, stop earlier.",
+    "Slide 3: How long do you play? If your last games go worse than your first, set a limit.",
+    "Slide 4: White or Black? A big gap between colours points to the openings to work on.",
+    "Slide 5: Which openings? Some sites show results by opening. Start with the one you lose most.",
+    "Slide 6: Who do you beat? Wins against stronger players show progress before the number moves.",
+    "Slide 7: A Chess Journey poster. Every clue is in your games. See them all at once."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "YOUR RATING GRAPH",
+      "title": "Your game history",
+      "title2": "is full of clues.",
+      "sub": "FIVE THINGS TO CHECK IN YOUR OWN GAMES",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "When do you lose?",
+      "tag": "CLUE 1",
+      "big": "1",
+      "body": "Look at the times of your last twenty losses. Do they bunch up late at night, or straight after work?",
+      "note": "If they do, that's your stop time. Play your rated games earlier.",
+      "labelA": "CHECK", "labelB": "IF SO"
+    },
+    {
+      "kind": "point",
+      "title": "How long do you play?",
+      "tag": "CLUE 2",
+      "big": "2",
+      "body": "Compare the first few games of a session with the last few. Do the later ones go worse?",
+      "note": "Set a number of games before you start, and stop there.",
+      "labelA": "CHECK", "labelB": "IF SO"
+    },
+    {
+      "kind": "point",
+      "title": "White or Black?",
+      "tag": "CLUE 3",
+      "big": "3",
+      "body": "Count your wins with White and with Black. A big gap between the two is worth noticing.",
+      "note": "The weaker colour shows which openings need work first.",
+      "labelA": "CHECK", "labelB": "IF SO"
+    },
+    {
+      "kind": "point",
+      "title": "Which openings?",
+      "tag": "CLUE 4",
+      "big": "4",
+      "body": "Some sites can show your results by opening. Find the opening you lose with most often.",
+      "note": "Learn the plan behind that one before adding anything new.",
+      "labelA": "CHECK", "labelB": "THEN"
+    },
+    {
+      "kind": "point",
+      "title": "Who do you beat?",
+      "tag": "CLUE 5",
+      "big": "5",
+      "body": "Look at the ratings of the players you beat. Are more of your wins against stronger players?",
+      "note": "That can show you're improving before your rating catches up.",
+      "labelA": "CHECK", "labelB": "IF SO"
+    },
+    {
+      "kind": "cta",
+      "title": "Every clue is in your games.",
+      "title2": "See them all at once.",
+      "sub": "Every game counted, on one print.",
+      "design": "spiral"
+    }
+  ]
+}
