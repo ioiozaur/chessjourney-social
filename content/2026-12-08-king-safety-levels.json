@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-08-king-safety-levels",
+  "series": "THE RATING LADDER",
+  "pillar": "Rating ladder",
+  "caption": "Keeping your king safe means something new at every level, from 400 to 2000. ♟️\n\nWhen do you usually castle? 👇\n\n#chess #chesstok #learnchess #chesstips #chessimprovement",
+  "ig_caption": "Keeping your king safe changes as you climb.\n\nAt first, just castle within your first ten moves: a king left in the middle gets caught when the centre opens. Next, leave the pawns in front of your castled king alone, because every push leaves a hole. Then count: if more of their pieces aim at your king than yours guard it, bring a defender back. Higher up, don't castle into an attack that is already coming. When kings castle on opposite sides, it becomes a race, so push your pawns at their king fast. Near the top, watch the colour of the squares round your king: swap off the bishop that guards them and they go weak.\n\nWhen do you usually castle? 👇\n\n#chess #learnchess #chesstips #chessimprovement #chessrating #kingsafety #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Is your king safe? What that means at every level, 400 to 2000.",
+    "Slide 2: 400 to 800. Castle within your first ten moves. A king in the middle gets caught.",
+    "Slide 3: 800 to 1000. Leave the pawns in front of your castled king alone. Each push leaves a hole.",
+    "Slide 4: 1000 to 1200. Count their pieces aimed at your king. If they outnumber your defenders, bring one back.",
+    "Slide 5: 1200 to 1400. Don't castle into an attack that is already on its way.",
+    "Slide 6: 1400 to 1700. Kings on opposite sides make a race. Push pawns at their king fast.",
+    "Slide 7: 1700 to 2000. Keep the bishop that guards the squares around your king.",
+    "Slide 8: A Chess Journey poster. Every king you kept safe is in the line."
+  ],
+  "slides": [
+    { "kind": "cover", "eyebrow": "THE RATING LADDER", "title": "Is your king safe?", "title2": "It depends on your level.", "sub": "KEEPING YOUR KING SAFE, 400 TO 2000", "art": "climb", "swipe": "Swipe for each level →" },
+    { "kind": "step", "from": 400, "to": 800, "tag": "CASTLE EARLY", "fix": "A king left in the middle gets caught when pawns swap and the centre opens.", "habit": "Bring out a knight and a bishop on one side, then castle within your first ten moves." },
+    { "kind": "step", "from": 800, "to": 1000, "tag": "LEAVE THE PAWNS", "fix": "Each pawn you push in front of your castled king leaves a hole. Pawns can't move back to fill it.", "habit": "Before pushing one, ask which square it stops guarding." },
+    { "kind": "step", "from": 1000, "to": 1200, "tag": "COUNT THE ATTACKERS", "fix": "An attack works when more of their pieces are near your king than yours.", "habit": "Count their pieces aimed at your king. If they outnumber your guards, bring one back." },
+    { "kind": "step", "from": 1200, "to": 1400, "tag": "DON'T CASTLE INTO IT", "fix": "If their pieces and pawns already point at one side, castling there walks into the attack.", "habit": "Look where their pieces aim first. Sometimes wait, or castle on the other side." },
+    { "kind": "step", "from": 1400, "to": 1700, "tag": "OPPOSITE SIDES", "fix": "When the kings castle on different sides, it becomes a race to attack first.", "habit": "Push your pawns at their king quickly. Every slow move helps them." },
+    { "kind": "step", "from": 1700, "to": 2000, "tag": "WEAK COLOURS", "fix": "If the bishop that guards the squares round your king is swapped off, those squares go weak.", "habit": "Think twice before trading that bishop, and watch for theirs aiming at the gaps." },
+    { "kind": "cta", "title": "Every king you kept safe", "title2": "is in the line.", "sub": "Your whole rating history, on one print.", "design": "grid" }
+  ]
+}

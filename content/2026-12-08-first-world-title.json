@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-08-first-world-title",
+  "series": "CHESS HISTORY",
+  "pillar": "Chess history and stories",
+  "caption": "The first official world champion lost four games in a row near the start of his match. Then he turned it round. 📜\n\nHave you ever come back from a bad start? 👇\n\n#chess #chesstok #chesshistory #worldchampion #learnchess",
+  "ig_caption": "The first official world championship match was played in 1886, between Wilhelm Steinitz and Johannes Zukertort.\n\nIt began in New York on 11 January, moved to St Louis, and finished in New Orleans on 29 March. The rule was simple: the first to win ten games takes the title, and draws don't count.\n\nSteinitz won the first game. Then Zukertort won the next four. After five games, Zukertort led 4–1.\n\nSteinitz didn't panic. By game nine it was level, and he won the match with ten wins, five losses and five draws. He stayed champion until 1894, when he lost the title to Emanuel Lasker.\n\nA bad run at the start was only the start of his story.\n\nHave you ever come back from a bad start? 👇\n\n#chess #chesshistory #worldchampion #chessfacts #learnchess #steinitz #chessjourney",
+  "alt": [
+    "Slide 1: Cover. The first world champion lost four in a row. The 1886 match, Steinitz against Zukertort.",
+    "Slide 2: 1886. The first official world championship match, played in New York, St Louis and New Orleans.",
+    "Slide 3: First to 10 wins. Draws did not count, so the match could run a long time.",
+    "Slide 4: 4–1 down. Steinitz won game one, then lost the next four.",
+    "Slide 5: 10–5. Steinitz levelled by game nine and won ten games to five, with five draws.",
+    "Slide 6: 1894. Steinitz stayed champion until he lost to Emanuel Lasker.",
+    "Slide 7: The lesson. A bad start is not the whole story. Judge the long run.",
+    "Slide 8: A Chess Journey poster. A bad run at the start is only part of the line."
+  ],
+  "slides": [
+    { "kind": "cover", "eyebrow": "CHESS HISTORY", "title": "The first world champion", "title2": "lost four in a row.", "sub": "THE 1886 MATCH: STEINITZ V ZUKERTORT", "art": "climb", "swipe": "Swipe →" },
+    { "kind": "point", "title": "The first title match", "tag": "THE MATCH", "big": "1886", "body": "In January 1886, Wilhelm Steinitz and Johannes Zukertort began the first official world championship match. It moved from New York to St Louis, then New Orleans.", "note": "Most historians count it as the first official world title match.", "labelA": "WHAT", "labelB": "ALSO" },
+    { "kind": "point", "title": "First to ten wins", "tag": "THE RULE", "big": "10", "body": "The first player to win ten games would be champion. Draws did not count at all.", "note": "So nobody knew how long it would last.", "labelA": "RULE", "labelB": "SO" },
+    { "kind": "point", "title": "A terrible start", "tag": "GAMES 1–5", "big": "4–1", "body": "Steinitz won the first game. Then Zukertort won the next four in a row.", "note": "After five games, Steinitz was 4–1 down.", "labelA": "WHAT", "labelB": "SCORE" },
+    { "kind": "point", "title": "The comeback", "tag": "GAMES 6–20", "big": "10–5", "body": "By game nine the score was level. Steinitz won the match with ten wins, five losses and five draws.", "note": "He became the first official world champion.", "labelA": "WHAT", "labelB": "SO" },
+    { "kind": "point", "title": "Champion for eight years", "tag": "AFTERWARDS", "big": "1894", "body": "Steinitz kept the title until 1894, when he lost a match to Emanuel Lasker.", "note": "Lasker then held it for 27 years.", "labelA": "WHAT", "labelB": "NEXT" },
+    { "kind": "point", "title": "A bad start isn't the story", "tag": "THE LESSON", "body": "Steinitz lost four games in a row to the best player around. He kept playing his way and won.", "note": "A bad week on your rating graph is a dip. Judge the long run.", "labelA": "WHY", "labelB": "TRY THIS" },
+    { "kind": "cta", "title": "A bad run at the start", "title2": "is only part of the line.", "sub": "Your whole rating history, on one print.", "design": "climb" }
+  ]
+}
