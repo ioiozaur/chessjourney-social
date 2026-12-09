@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-09-slav-levels",
+  "series": "THREE LEVELS",
+  "pillar": "Openings by level",
+  "caption": "The Slav Defence at 800, 1200 and 1600: hold d5 with a pawn and keep your light bishop free. ♟️\n\nDo you play 2...c6 against the Queen's Gambit? 👇\n\n#chess #chesstok #chessopenings #slavdefence #learnchess",
+  "ig_caption": "The Slav Defence starts 1.d4 d5 2.c4 c6. Black meets the Queen's Gambit by guarding d5 with a pawn. Here it is at three levels.\n\nAt 800: 2...c6 holds d5, and the light-squared bishop on c8 is still free to come out. With 2...e6 it would be shut in behind its own pawns.\nAlso at 800: after 3.Nf3 Nf6 4.Nc3 dxc4, White plays 5.a4. Without it, Black could keep the extra pawn with ...b5.\nAt 1200: the main line. Black brings the bishop out to f5 first, then plays ...e6, and ...Bb4 pins the knight on c3.\nAlso at 1200: bringing the bishop out too early has a cost. After 3...Bf5 4.cxd5 cxd5 5.Qb3, the queen hits b7 and d5 at once.\nAt 1600: the Semi-Slav Meran. Black plays ...e6 first, takes on c4, then ...b5 attacks the bishop and wins time. Next come ...Bb7, ...a6 and ...c5.\n\nDo you play 2...c6 against the Queen's Gambit? 👇\n\n#chess #chessopenings #slavdefence #queensgambit #learnchess #chesstips #chessstrategy #chessjourney",
+  "alt": [
+    "Slide 1: Cover. The Slav Defence at 800, 1200 and 1600. A chess diagram after 1.d4 d5 2.c4 c6.",
+    "Slide 2: Level 800 diagram after 2...c6. The pawn guards d5 and the c8 bishop stays free.",
+    "Slide 3: Level 800 diagram after 5.a4. White stops ...b5 so Black can't keep the c4 pawn.",
+    "Slide 4: Level 1200 diagram after 7...Bb4, the main line. Bishop to f5 first, then ...e6.",
+    "Slide 5: Level 1200 diagram after 5.Qb3. An early ...Bf5 leaves b7 weak; the queen hits b7 and d5.",
+    "Slide 6: Level 1600 diagram after 8.Bd3, the Semi-Slav Meran. ...b5 wins time; ...Bb7 and ...c5 follow.",
+    "Slide 7: A Chess Journey poster. Every opening you tried is on the poster too."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "ONE OPENING, THREE LEVELS",
+      "title": "The Slav Defence",
+      "title2": "at 800, 1200 and 1600.",
+      "sub": "2...c6: GUARD THE CENTRE, FREE THE BISHOP",
+      "art": "board",
+      "moves": "d4 d5 c4 c6",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "At 800: the idea",
+      "tag": "2...c6",
+      "moves": "d4 d5 c4 c6",
+      "take": "White offers the c-pawn. Black guards d5 with another pawn, so the centre holds firm.",
+      "edge": "The bishop on c8 can still come out. With 2...e6 it would be shut in behind its own pawns.",
+      "movesText": "1.d4 d5 2.c4 c6"
+    },
+    {
+      "kind": "board",
+      "title": "At 800: the a4 move",
+      "tag": "5.a4",
+      "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4",
+      "take": "Now Black takes on c4. Without a4, Black could keep that extra pawn with ...b5.",
+      "edge": "a4 stops ...b5. White wins the pawn back later with e3 and Bxc4.",
+      "movesText": "… 3.Nf3 Nf6 4.Nc3 dxc4 5.a4"
+    },
+    {
+      "kind": "board",
+      "title": "At 1200: the main line",
+      "tag": "5...Bf5",
+      "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5 e3 e6 Bxc4 Bb4",
+      "take": "The bishop goes out to f5 first, then ...e6 follows. No Black piece is shut in.",
+      "edge": "...Bb4 pins the c3 knight to the king, which makes White's push e4 harder.",
+      "movesText": "… 5.a4 Bf5 6.e3 e6 7.Bxc4 Bb4"
+    },
+    {
+      "kind": "board",
+      "title": "At 1200: not too soon",
+      "tag": "3...Bf5?!",
+      "moves": "d4 d5 c4 c6 Nf3 Bf5 cxd5 cxd5 Qb3",
+      "take": "The bishop has left c8, so b7 has lost a guard. Qb3 hits b7 and d5 at once.",
+      "edge": "That's why most Slav players play ...Nf6 first and bring the bishop out a little later.",
+      "movesText": "… 3.Nf3 Bf5 4.cxd5 cxd5 5.Qb3"
+    },
+    {
+      "kind": "board",
+      "title": "At 1600: the Semi-Slav",
+      "tag": "7...b5",
+      "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 e3 Nbd7 Bd3 dxc4 Bxc4 b5 Bd3",
+      "take": "Black plays ...e6 first, takes on c4, then ...b5 attacks the bishop and gains time.",
+      "edge": "Next come ...Bb7, ...a6 and ...c5 to strike at White's centre.",
+      "gold": "MERAN VARIATION",
+      "movesText": "… 4.Nc3 e6 5.e3 Nbd7 6.Bd3 dxc4 7.Bxc4 b5 8.Bd3"
+    },
+    {
+      "kind": "cta",
+      "title": "Every opening you tried",
+      "title2": "is on the poster too.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "spiral"
+    }
+  ]
+}

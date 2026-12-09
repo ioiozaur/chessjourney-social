@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-09-sleepy-rooks",
+  "series": "PLATEAU FIXES",
+  "pillar": "Plateau fixes",
+  "caption": "Stuck around 1300? Your rooks may be sleeping in the corners. Five habits to wake them up. ♟️\n\nWhen did your rooks last move before move 20? 👇\n\n#chess #chesstok #chessimprovement #chesstips #learnchess",
+  "ig_caption": "Stuck around 1300? Look at your rooks.\n\nRooks start in the corners, behind everything else, so they are often the last pieces to join the game. A rook is worth about five pawns. Leave it in the corner and you are playing without it.\n\nFive habits:\n1. Connect your rooks. Castle, then move your knights, bishops and queen off the back row until the rooks can see each other.\n2. Find the open file. A file is a column of the board. One with no pawns on it is open, and a rook there can travel all the way up.\n3. Aim for the seventh row (the second row for Black). A rook there attacks pawns from the side and keeps the enemy king boxed in.\n4. Put rooks behind passed pawns: behind yours to push them on, behind theirs to chase them.\n5. In the endgame, keep your rook active. A rook that attacks is worth more than one that only guards.\n\nWhen did your rooks last move before move 20? 👇\n\n#chess #chessimprovement #chesstips #learnchess #chessstrategy #chessrating #chessendgame #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Stuck at 1300? Your rooks are asleep. Five habits to wake them up.",
+    "Slide 2: Rooks start in the corners and join last. A rook is worth about five pawns.",
+    "Slide 3: Habit 1. Connect your rooks: clear the back row so they see each other.",
+    "Slide 4: Habit 2. Find the open file, a column with no pawns, and put a rook there.",
+    "Slide 5: Habit 3. A rook on the seventh row attacks pawns and boxes in the king.",
+    "Slide 6: Habit 4. Rooks belong behind passed pawns, yours or theirs.",
+    "Slide 7: Habit 5. In the endgame, keep your rook active, not just guarding.",
+    "Slide 8: A Chess Journey poster. Wake up your rooks and watch the line climb."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "PLATEAU FIXES",
+      "title": "Stuck at 1300?",
+      "title2": "Your rooks are asleep.",
+      "sub": "FIVE HABITS TO WAKE THEM UP",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "Why rooks sleep",
+      "tag": "FIRST",
+      "big": "?",
+      "body": "Rooks start in the corners, behind everything else. So they are often the last pieces to join the game.",
+      "note": "A rook is worth about five pawns. Leave it in the corner and you are playing without it.",
+      "labelA": "WHY",
+      "labelB": "SO"
+    },
+    {
+      "kind": "point",
+      "title": "Connect your rooks",
+      "tag": "HABIT 1",
+      "big": "1",
+      "body": "Castle, then move your knights, bishops and queen off the back row until your two rooks can see each other.",
+      "note": "Connected rooks guard each other and can go to any file."
+    },
+    {
+      "kind": "point",
+      "title": "Find the open file",
+      "tag": "HABIT 2",
+      "big": "2",
+      "body": "A file is a column of the board. One with no pawns on it is open. A rook there can travel all the way up.",
+      "note": "Get there first. If both sides want it, swap or double your rooks."
+    },
+    {
+      "kind": "point",
+      "title": "Aim for the seventh row",
+      "tag": "HABIT 3",
+      "big": "3",
+      "body": "The seventh row is where the enemy pawns start (the second row for Black). A rook there attacks pawns from the side.",
+      "note": "It also keeps the enemy king boxed in on the back row."
+    },
+    {
+      "kind": "point",
+      "title": "Behind passed pawns",
+      "tag": "HABIT 4",
+      "big": "4",
+      "body": "A passed pawn has no enemy pawn in its way. Put your rook behind it: behind yours to push it on, behind theirs to chase it.",
+      "note": "As the pawn moves up, a rook behind it gets stronger."
+    },
+    {
+      "kind": "point",
+      "title": "Keep it active",
+      "tag": "HABIT 5",
+      "big": "5",
+      "body": "In the endgame, a rook that attacks pawns or cuts off the king is worth more than one stuck guarding.",
+      "note": "If your rook only defends, let your king take over the guarding and free the rook."
+    },
+    {
+      "kind": "cta",
+      "title": "Wake up your rooks,",
+      "title2": "and watch the line climb.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "climb"
+    }
+  ]
+}
