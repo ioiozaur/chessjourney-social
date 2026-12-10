@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-10-new-account-jumps",
+  "series": "YOUR RATING GRAPH",
+  "pillar": "Your rating graph",
+  "caption": "New account and your rating is jumping all over the place? That's normal. Here's why. 📈\n\nHow did your first week of rated games go? 👇\n\n#chess #chesstok #chessrating #learnchess #chessbeginner",
+  "ig_caption": "New account, and your rating is jumping all over the place? That's normal.\n\nWhen you join, the site doesn't know you yet. On Lichess your rating starts at 1500 with a wide margin either side, because it is only a rough guess.\n\nWhile the site is unsure, each result moves your rating a lot. As it learns your level, each game moves it less. On Lichess, a question mark after a rating means it is still provisional.\n\nSome sites ask your level when you join. Pick honestly: start too high and your first games will pull you down.\n\nSo don't judge your level from your first games. Wait for the swings to settle, then watch the line over months.\n\nHow did your first week of rated games go? 👇\n\n#chess #chessrating #learnchess #chessbeginner #chessimprovement #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. New account? Expect big jumps. Why your first rating moves so fast.",
+    "Slide 2: The site doesn't know you yet. On Lichess a new rating starts at 1500 with a wide margin.",
+    "Slide 3: Early games move it more. While the site is unsure, each result moves your rating a lot.",
+    "Slide 4: The question mark. On Lichess it means the rating is still provisional.",
+    "Slide 5: Start at the right level. Pick your level honestly when a site asks.",
+    "Slide 6: Judge later, not now. Wait for the swings to settle, then watch the line over months.",
+    "Slide 7: A Chess Journey poster. Every line starts somewhere. Your first game is on it too."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "YOUR RATING GRAPH",
+      "title": "New account?",
+      "title2": "Expect big jumps.",
+      "sub": "WHY YOUR FIRST RATING MOVES SO FAST",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "The site doesn't know you yet",
+      "tag": "POINT 1",
+      "big": "1",
+      "body": "A new rating is only a rough guess. On Lichess it starts at 1500, with a wide margin either side.",
+      "note": "That wide margin is why a new rating swings so much.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "Early games move it more",
+      "tag": "POINT 2",
+      "big": "2",
+      "body": "While the site is unsure of you, each result moves your rating a lot. As it learns your level, each game moves it less.",
+      "note": "Big early jumps are normal. They are not a verdict on you.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "The question mark",
+      "tag": "POINT 3",
+      "big": "3",
+      "body": "On Lichess, a question mark after a rating means it is still provisional: the site isn't sure of it yet.",
+      "note": "It goes once you've played enough rated games against similar players.",
+      "labelA": "WHAT IT MEANS",
+      "labelB": "WHEN IT GOES"
+    },
+    {
+      "kind": "point",
+      "title": "Start at the right level",
+      "tag": "POINT 4",
+      "big": "4",
+      "body": "Some sites ask your level when you join. Pick honestly: start too high and your first games will pull you down.",
+      "note": "That drop is the guess correcting, not you getting worse.",
+      "labelB": "REMEMBER"
+    },
+    {
+      "kind": "point",
+      "title": "Judge later, not now",
+      "tag": "POINT 5",
+      "big": "5",
+      "body": "Your first games show where the guess began, not where you are. Wait for the swings to settle.",
+      "note": "Then watch the line over months, not days."
+    },
+    {
+      "kind": "cta",
+      "title": "Every line starts somewhere.",
+      "title2": "Your first game is on it too.",
+      "sub": "Every game counted, on one print.",
+      "design": "spiral"
+    }
+  ]
+}

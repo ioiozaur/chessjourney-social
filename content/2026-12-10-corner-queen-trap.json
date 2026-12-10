@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-10-corner-queen-trap",
+  "series": "TRAPS AND TRICKS",
+  "pillar": "Traps and tricks",
+  "caption": "Black's queen took a free rook in the corner. One quiet bishop move later, she had no way out. ♟️\n\nWould you have taken the rook? 👇\n\n#chess #chesstok #chesstraps #learnchess #chesstactics",
+  "ig_caption": "A free rook in the corner? Check the way out first.\n\nNezhmetdinov v Konstantinov, Rostov 1936. White plays 11.c3, attacking Black's bishop on d4. Black gives the bishop instead: 11...Bxc3+ 12.bxc3 Qxc3+ 13.Qd2. Two pawns for the bishop, and now the queen eyes the rook on a1.\n\n13...Qxa1?? Black is a rook up. But after the quiet 14.Bb1!, every square the queen can reach is guarded by White. Next comes 15.Bb2, shutting the door, and Black resigned.\n\nThe habit: a queen deep in the enemy corner has very few squares. Before you grab, ask how she gets home.\n\nWould you have taken the rook? 👇\n\n#chess #chesstraps #learnchess #chesstactics #chesshistory #frenchdefence #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. A free rook in the corner? Check the way out first. Diagram of Black's queen trapped on a1.",
+    "Slide 2: Diagram after 11.c3. White's pawn attacks Black's bishop on d4. Nezhmetdinov v Konstantinov, Rostov 1936.",
+    "Slide 3: Diagram after 13.Qd2. Black gave the bishop for two pawns; the queen now attacks the rook on a1.",
+    "Slide 4: Diagram after 13...Qxa1. Black's queen takes the rook in the corner and is a rook ahead.",
+    "Slide 5: Diagram after 14.Bb1. Every square the queen can reach is guarded. Black resigned.",
+    "Slide 6: The habit. Before you grab a piece in the corner, ask how your queen gets home.",
+    "Slide 7: A Chess Journey poster. The grabs that went wrong taught you the most."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "TRAPS AND TRICKS",
+      "title": "A free rook in the corner?",
+      "title2": "Check the way out first.",
+      "sub": "THE QUEEN THAT NEVER GOT HOME",
+      "art": "board",
+      "moves": "e4 e6 d4 d5 e5 c5 dxc5 Bxc5 Bd3 Nc6 Qe2 Qc7 Nf3 Nd4 Nxd4 Bxd4 f4 Ne7 Na3 a6 c3 Bxc3+ bxc3 Qxc3+ Qd2 Qxa1 Bb1",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "The bishop is hit",
+      "tag": "THE START",
+      "moves": "e4 e6 d4 d5 e5 c5 dxc5 Bxc5 Bd3 Nc6 Qe2 Qc7 Nf3 Nd4 Nxd4 Bxd4 f4 Ne7 Na3 a6 c3",
+      "flip": true,
+      "take": "Nezhmetdinov v Konstantinov, Rostov 1936. White plays 11.c3, and the pawn attacks Black's bishop on d4.",
+      "edge": "Black doesn't retreat. Black has a greedy idea instead.",
+      "movesText": "… 10.Na3 a6 11.c3"
+    },
+    {
+      "kind": "board",
+      "title": "Pawns with check",
+      "tag": "THE BAIT",
+      "moves": "e4 e6 d4 d5 e5 c5 dxc5 Bxc5 Bd3 Nc6 Qe2 Qc7 Nf3 Nd4 Nxd4 Bxd4 f4 Ne7 Na3 a6 c3 Bxc3+ bxc3 Qxc3+ Qd2",
+      "flip": true,
+      "take": "11...Bxc3+ 12.bxc3 Qxc3+ 13.Qd2. Black has given the bishop for two pawns.",
+      "edge": "Now the queen attacks the rook on a1. It looks like a free rook.",
+      "movesText": "11...Bxc3+ 12.bxc3 Qxc3+ 13.Qd2"
+    },
+    {
+      "kind": "board",
+      "title": "The grab",
+      "tag": "BLACK FALLS",
+      "moves": "e4 e6 d4 d5 e5 c5 dxc5 Bxc5 Bd3 Nc6 Qe2 Qc7 Nf3 Nd4 Nxd4 Bxd4 f4 Ne7 Na3 a6 c3 Bxc3+ bxc3 Qxc3+ Qd2 Qxa1",
+      "flip": true,
+      "take": "13...Qxa1?? Black takes the rook and is now a rook ahead.",
+      "edge": "But the queen is in the far corner, deep in White's camp. Count her ways out.",
+      "movesText": "13...Qxa1??"
+    },
+    {
+      "kind": "board",
+      "title": "The door shuts",
+      "tag": "QUEEN TRAPPED",
+      "gold": true,
+      "moves": "e4 e6 d4 d5 e5 c5 dxc5 Bxc5 Bd3 Nc6 Qe2 Qc7 Nf3 Nd4 Nxd4 Bxd4 f4 Ne7 Na3 a6 c3 Bxc3+ bxc3 Qxc3+ Qd2 Qxa1 Bb1",
+      "flip": true,
+      "take": "14.Bb1! A quiet move. Now every square the queen can reach is guarded by White.",
+      "edge": "Next comes 15.Bb2, and the queen is lost. Black resigned.",
+      "movesText": "13...Qxa1?? 14.Bb1!"
+    },
+    {
+      "kind": "point",
+      "title": "Ask how she gets home",
+      "tag": "THE HABIT",
+      "body": "A queen deep in the enemy corner has very few squares. One quiet move can cover them all.",
+      "note": "Before you grab a piece in the corner, count your queen's ways back.",
+      "labelA": "WHY", "labelB": "TRY THIS"
+    },
+    {
+      "kind": "cta",
+      "title": "The grabs that went wrong",
+      "title2": "taught you the most.",
+      "sub": "Every game counted, on one print.",
+      "design": "grid"
+    }
+  ]
+}
