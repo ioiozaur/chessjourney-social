@@ -763,5 +763,31 @@
     "reel_post_id": "6b1a59304d9d51b4d4c81604",
     "reel_time": "2026-12-10T17:00:00+00:00",
     "status": "private on TikTok, drafts on Instagram"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "2026-12-11-longest-game",
+    "pillar": "Chess history and stories",
+    "topic": "Longest tournament game: Nikolić v Arsović, Belgrade 1989, 269 moves, over 20h15m, adjourned many times, drawn; 50-move rule (claim over the board); 75-move automatic draw since 1 July 2014",
+    "design": "climb",
+    "zernio_post_id": "6b1ba9b46e00cd4beb3b1349",
+    "instagram_post_id": "6b1ba9df6517536cd8337f09",
+    "instagram_time": "2026-12-11T19:30:00+00:00",
+    "reel_post_id": "6b1ba9e06e00cd4beb3b1414",
+    "reel_time": "2026-12-11T13:00:00+00:00",
+    "status": "private on TikTok, drafts on Instagram"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "2026-12-11-thinking-ahead-levels",
+    "pillar": "Rating ladder",
+    "topic": "Thinking ahead / calculation by level 400-2000: one move ahead (what can they take), checks and captures first for both sides, count captures to the end, two or three candidate moves, judge the end position, one last fresh look",
+    "design": "grid",
+    "zernio_post_id": "6b1ba9c5058e0f57cf7e355c",
+    "instagram_post_id": "6b1ba9f36517536cd8337f7f",
+    "instagram_time": "2026-12-11T20:30:00+00:00",
+    "reel_post_id": "6b1ba9f36517536cd8337f8d",
+    "reel_time": "2026-12-11T17:00:00+00:00",
+    "status": "private on TikTok, drafts on Instagram"
   }
 ]
