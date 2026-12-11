@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-11-thinking-ahead-levels",
+  "series": "THE RATING LADDER",
+  "pillar": "Rating ladder",
+  "caption": "Thinking ahead means something new at every level, from 400 to 2000. ♟️\n\nWhich step are you working on right now? 👇\n\n#chess #chesstok #learnchess #chesstips #chessimprovement",
+  "ig_caption": "Thinking ahead changes as you climb.\n\nAt first, look one move ahead: picture the board after your move and ask what they can take. Next, look at checks and captures first, for both sides, because they leave the other player few choices. Then, when pieces are being swapped, count every capture to the very end. Higher up, find two or three possible moves before working any of them out. After that, judge where each line ends: who is better there, and why? Near the top, take one last fresh look before you move, because even strong players miss a simple reply after a long think.\n\nWhich step are you working on right now? 👇\n\n#chess #learnchess #chesstips #chessimprovement #chessrating #calculation #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Thinking ahead? Each level adds a step. How to work out moves, 400 to 2000.",
+    "Slide 2: 400 to 800. Look one move ahead: picture the board after your move and ask what they can take.",
+    "Slide 3: 800 to 1000. Checks and captures first, for both sides.",
+    "Slide 4: 1000 to 1200. When pieces are swapped, count every capture to the end.",
+    "Slide 5: 1200 to 1400. Find two or three possible moves before working any out.",
+    "Slide 6: 1400 to 1700. At the end of each line, judge who is better and why.",
+    "Slide 7: 1700 to 2000. Before you move, take one last fresh look for checks, captures and threats.",
+    "Slide 8: A Chess Journey poster. Every long think is somewhere on the line."
+  ],
+  "slides": [
+    { "kind": "cover", "eyebrow": "THE RATING LADDER", "title": "Thinking ahead?", "title2": "Each level adds a step.", "sub": "HOW TO WORK OUT MOVES, 400 TO 2000", "art": "climb", "swipe": "Swipe for each level →" },
+    { "kind": "step", "from": 400, "to": 800, "tag": "ONE MOVE AHEAD", "fix": "Most early losses come from not looking at their reply at all.", "habit": "Picture the board after your move, then ask: what can they take?" },
+    { "kind": "step", "from": 800, "to": 1000, "tag": "CHECKS FIRST", "fix": "Checks and captures leave the other player very few choices, so they are the easiest moves to work out.", "habit": "Look at every check and capture, for both sides, before anything else." },
+    { "kind": "step", "from": 1000, "to": 1200, "tag": "FINISH THE COUNT", "fix": "Swaps go wrong when you stop counting halfway and miss the last capture.", "habit": "Count every capture to the very end, then see who has more left." },
+    { "kind": "step", "from": 1200, "to": 1400, "tag": "TWO OR THREE CHOICES", "fix": "Playing the first good-looking move means you never see the better one.", "habit": "Find two or three possible moves first. Then work out each one." },
+    { "kind": "step", "from": 1400, "to": 1700, "tag": "JUDGE THE END", "fix": "Working out a line is only half the job. You also have to judge where it ends.", "habit": "At the end of each line, stop and ask: who is better here, and why?" },
+    { "kind": "step", "from": 1700, "to": 2000, "tag": "ONE LAST LOOK", "fix": "Even strong players miss a simple reply after a long think.", "habit": "Once you have chosen, look again with fresh eyes: their checks, captures and threats." },
+    { "kind": "cta", "title": "Every long think", "title2": "is somewhere on the line.", "sub": "Your whole rating history, on one print.", "design": "grid" }
+  ]
+}

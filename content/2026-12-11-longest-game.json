@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-11-longest-game",
+  "series": "CHESS HISTORY",
+  "pillar": "Chess history and stories",
+  "caption": "269 moves, over 20 hours, and it still ended in a draw. The story of chess's longest tournament game. ♟️\n\nWhat's the longest game you've ever played? 👇\n\n#chess #chesstok #chesshistory #learnchess #chessfacts",
+  "ig_caption": "269 moves. Over 20 hours. Still a draw.\n\nIn Belgrade in 1989, Ivan Nikolić and Goran Arsović played what is often called the longest tournament game ever: 269 moves, over 20 hours and 15 minutes. In those days an unfinished game could be paused and carried on later, and this one was stopped and restarted many times. In the end, neither player could win: a draw.\n\nTwo rules keep games from going on and on. The 50-move rule: if 50 moves pass for each side with no capture and no pawn move, the player to move can claim a draw. Over the board you have to claim it yourself. And since July 2014, after 75 such moves the game is drawn at once, with no claim needed.\n\nWhat's the longest game you've ever played? 👇\n\n#chess #chesshistory #learnchess #chessfacts #chessrules #chesstips #chessjourney",
+  "alt": [
+    "Slide 1: Cover. 269 moves. Still a draw. The longest tournament game, Belgrade 1989.",
+    "Slide 2: 269. Nikolić v Arsović, Belgrade 1989, often called the longest tournament game ever.",
+    "Slide 3: Over 20 hours. The game was paused and restarted many times.",
+    "Slide 4: A half. After 269 moves, neither player could win. It was a draw.",
+    "Slide 5: 50. The 50-move rule: no capture or pawn move for 50 moves each, and you can claim a draw.",
+    "Slide 6: 75. Since July 2014, after 75 such moves the game is drawn at once.",
+    "Slide 7: A Chess Journey poster. Long games and short ones, every one is in the line."
+  ],
+  "slides": [
+    { "kind": "cover", "eyebrow": "CHESS HISTORY", "title": "269 moves.", "title2": "Still a draw.", "sub": "THE LONGEST TOURNAMENT GAME: BELGRADE 1989", "art": "climb", "swipe": "Swipe →" },
+    { "kind": "point", "title": "The longest tournament game", "tag": "THE GAME", "big": "269", "body": "Belgrade, 1989. Ivan Nikolić and Goran Arsović played 269 moves each in one tournament game.", "note": "It is often called the longest tournament game ever played.", "labelA": "WHAT", "labelB": "ALSO" },
+    { "kind": "point", "title": "Over twenty hours", "tag": "THE TIME", "big": "20h", "body": "The game took over 20 hours and 15 minutes. Back then, an unfinished game could be paused and carried on later.", "note": "This one was stopped and restarted many times.", "labelA": "HOW LONG", "labelB": "HOW" },
+    { "kind": "point", "title": "And then a draw", "tag": "THE RESULT", "big": "½", "body": "After all those moves and hours, neither player could find a way to win. The game ended in a draw.", "note": "Each player got half a point.", "labelA": "RESULT", "labelB": "SO" },
+    { "kind": "point", "title": "The 50-move rule", "tag": "RULE 1", "big": "50", "body": "If 50 moves pass for each side with no capture and no pawn move, the player to move can claim a draw.", "note": "Over the board you have to claim it yourself. It isn't automatic.", "labelA": "THE RULE", "labelB": "REMEMBER" },
+    { "kind": "point", "title": "The 75-move rule", "tag": "RULE 2", "big": "75", "body": "Since July 2014, after 75 moves each with no capture and no pawn move, the game is drawn at once.", "note": "No claim needed. The arbiter simply ends it.", "labelA": "THE RULE", "labelB": "REMEMBER" },
+    { "kind": "cta", "title": "Long games and short ones,", "title2": "every one is in the line.", "sub": "Every game counted, on one print.", "design": "climb" }
+  ]
+}
