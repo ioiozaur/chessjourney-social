@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-12-petrov-levels",
+  "series": "THREE LEVELS",
+  "pillar": "Openings by level",
+  "caption": "The Petrov Defence at 800, 1200 and 1600: answer the attack on e5 with your own attack on e4. ♟️\n\nHave you fallen for the copycat trap? 👇\n\n#chess #chesstok #chessopenings #petrovdefence #learnchess",
+  "ig_caption": "The Petrov Defence starts 1.e4 e5 2.Nf3 Nf6. Instead of guarding the e5 pawn, Black attacks White's e4 pawn. It is also called the Russian Defence, after Alexander Petrov, a Russian master of the 1800s. Here it is at three levels.\n\nAt 800: the idea. White's knight hits e5, so Black's knight hits e4.\nAlso at 800: the copycat trap. After 3.Nxe5, copying with 3...Nxe4? runs into 4.Qe2. If Black now plays 4...Nf6??, 5.Nc6+ is check from the queen, and the knight attacks Black's queen. Play 3...d6 first instead.\nAt 1200: the main line. 3...d6 kicks the knight, 4.Nf3 Nxe4 wins the pawn back, and 5.d4 d5 6.Bd3 gives a calm, even game.\nAt 1600: White's sharper try 5.Nc3. White takes doubled pawns, develops fast and castles on the queen's side. With kings on opposite sides, both race to attack.\nAlso at 1600: 3.d4, opening the centre at once. Black takes on e4, guards the knight with ...d5 and swaps with ...Nd7.\n\nHave you fallen for the copycat trap? 👇\n\n#chess #chessopenings #petrovdefence #russiandefence #learnchess #chesstips #chesstraps #chessjourney",
+  "alt": [
+    "Slide 1: Cover. The Petrov Defence at 800, 1200 and 1600. A chess diagram after 1.e4 e5 2.Nf3 Nf6.",
+    "Slide 2: Level 800 diagram after 2...Nf6. Black attacks e4 instead of guarding e5.",
+    "Slide 3: Level 800 diagram after 5.Nc6+. Copying with 3...Nxe4 loses the queen to a discovered check.",
+    "Slide 4: Level 1200 diagram after 6.Bd3, the main line. Kick the knight with ...d6 first, then take e4.",
+    "Slide 5: Level 1600 diagram after 9.O-O-O. White's sharp 5.Nc3: doubled pawns, fast pieces, castle long.",
+    "Slide 6: Level 1600 diagram after 7...Bd6. White's 3.d4 opens the centre; Black answers with ...d5 and ...Nd7.",
+    "Slide 7: A Chess Journey poster. Every opening you tried is on the poster too."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "ONE OPENING, THREE LEVELS",
+      "title": "The Petrov Defence",
+      "title2": "at 800, 1200 and 1600.",
+      "sub": "2...Nf6: ATTACK BACK, DON'T JUST GUARD",
+      "art": "board",
+      "moves": "e4 e5 Nf3 Nf6",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "board",
+      "title": "At 800: the idea",
+      "tag": "2...Nf6",
+      "moves": "e4 e5 Nf3 Nf6",
+      "take": "White's knight hits the e5 pawn. Black doesn't guard it. Black's knight hits e4 instead.",
+      "edge": "If White takes on e5, Black can win the e4 pawn back. Material stays level.",
+      "movesText": "1.e4 e5 2.Nf3 Nf6"
+    },
+    {
+      "kind": "board",
+      "title": "At 800: the copycat trap",
+      "tag": "5.Nc6+",
+      "moves": "e4 e5 Nf3 Nf6 Nxe5 Nxe4 Qe2 Nf6 Nc6+",
+      "take": "Copying with 3...Nxe4? meets 4.Qe2. After 4...Nf6??, the knight jumps away with check from the queen.",
+      "edge": "The knight also hits Black's queen, which is lost. Play 3...d6 first, then take on e4.",
+      "movesText": "… 3.Nxe5 Nxe4? 4.Qe2 Nf6?? 5.Nc6+"
+    },
+    {
+      "kind": "board",
+      "title": "At 1200: the main line",
+      "tag": "3...d6",
+      "moves": "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3",
+      "take": "...d6 kicks the knight away first. Only then does Black take the e4 pawn back.",
+      "edge": "...d5 props up the knight on e4. Even material, a calm game, easy to play.",
+      "movesText": "… 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 d5 6.Bd3"
+    },
+    {
+      "kind": "board",
+      "title": "At 1600: the sharp try",
+      "tag": "5.Nc3",
+      "moves": "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 Nc6 Qd2 Be6 O-O-O",
+      "take": "White takes doubled pawns on purpose, to get the pieces out fast and castle on the queen's side.",
+      "edge": "Kings on opposite sides means a race. Both sides push pawns at the other king.",
+      "movesText": "… 5.Nc3 Nxc3 6.dxc3 Be7 7.Be3 Nc6 8.Qd2 Be6 9.O-O-O"
+    },
+    {
+      "kind": "board",
+      "title": "At 1600: 3.d4",
+      "tag": "3.d4",
+      "moves": "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 Nxe5 Nd7 Nxd7 Bxd7 O-O Bd6",
+      "take": "White opens the centre at once. Black takes on e4 and guards the knight with ...d5.",
+      "edge": "...Nd7 swaps off White's strong knight. Then Black develops and castles.",
+      "gold": "STEINITZ ATTACK",
+      "movesText": "… 3.d4 Nxe4 4.Bd3 d5 5.Nxe5 Nd7 6.Nxd7 Bxd7 7.O-O Bd6"
+    },
+    {
+      "kind": "cta",
+      "title": "Every opening you tried",
+      "title2": "is on the poster too.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "spiral"
+    }
+  ]
+}

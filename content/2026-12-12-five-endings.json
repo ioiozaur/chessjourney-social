@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-12-five-endings",
+  "series": "PLATEAU FIXES",
+  "pillar": "Plateau fixes",
+  "caption": "Stuck around 1500? Learn five basic endings and play the end of the game calmly. ♟️\n\nWhich ending do you find hardest? 👇\n\n#chess #chesstok #chessendgame #chessimprovement #learnchess",
+  "ig_caption": "Stuck around 1500? Look at how your games end.\n\nWhen only a few pieces are left, players who know the basic endings play fast and calmly. Players who don't often spend their clock and throw away half a point. Each of these can be learned in an evening.\n\n1. Mate with a queen. Use the queen to shrink the lone king's box, then bring your own king up to help. Watch for stalemate: leave their king a square until the mate.\n2. Mate with a rook. Harder than the queen. King and rook work together to push their king to the edge, one row at a time.\n3. The rule of the square. Picture a square from the pawn to its queening square. If the other king can step inside it, it catches the pawn.\n4. King in front of the pawn. With king and pawn against king, lead with your king. Learn the opposition: kings facing each other, one square between.\n5. The Philidor draw. A pawn down in a rook ending? King in front of the pawn, rook on your third row. When the pawn steps onto that row, send the rook to the far end and check from behind.\n\nWhich ending do you find hardest? 👇\n\n#chess #chessendgame #chessimprovement #chesstips #learnchess #chessstrategy #chessrating #chessjourney",
+  "alt": [
+    "Slide 1: Cover. Stuck at 1500? Learn these five endings. The basics every climber knows.",
+    "Slide 2: Why endings matter: knowing the basic ones lets you play the end of the game fast and calmly.",
+    "Slide 3: Ending 1. Mate with a queen: shrink the king's box, bring your king, watch for stalemate.",
+    "Slide 4: Ending 2. Mate with a rook: king and rook push the lone king to the edge together.",
+    "Slide 5: Ending 3. The rule of the square: can the king catch a runaway pawn?",
+    "Slide 6: Ending 4. King in front of the pawn, and the opposition: kings facing with one square between.",
+    "Slide 7: Ending 5. The Philidor draw: rook on your third row, then check from behind.",
+    "Slide 8: A Chess Journey poster. Every ending you saved is part of the climb."
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "PLATEAU FIXES",
+      "title": "Stuck at 1500?",
+      "title2": "Learn these five endings.",
+      "sub": "THE BASICS EVERY CLIMBER KNOWS",
+      "art": "climb",
+      "swipe": "Swipe →"
+    },
+    {
+      "kind": "point",
+      "title": "Why endings matter",
+      "tag": "FIRST",
+      "big": "?",
+      "body": "Many games come down to a few pieces each. If you know the basic endings, you can play them fast and calmly.",
+      "note": "Each of these can be learned in an evening and kept for life.",
+      "labelA": "WHY",
+      "labelB": "SO"
+    },
+    {
+      "kind": "point",
+      "title": "Mate with a queen",
+      "tag": "ENDING 1",
+      "big": "1",
+      "body": "King and queen against a lone king. Use the queen to shrink the king's box, then bring your own king up to help.",
+      "note": "Watch for stalemate: leave their king a square to move to, until the mate."
+    },
+    {
+      "kind": "point",
+      "title": "Mate with a rook",
+      "tag": "ENDING 2",
+      "big": "2",
+      "body": "Harder than the queen. Your king and rook work together to push their king to the edge, one row at a time.",
+      "note": "Practise it against the computer until you can do it without thinking."
+    },
+    {
+      "kind": "point",
+      "title": "The rule of the square",
+      "tag": "ENDING 3",
+      "big": "3",
+      "body": "Can a king catch a runaway pawn? Picture a square from the pawn to its queening square. If the king can step inside it, it catches the pawn.",
+      "note": "No long counting needed. One look tells you who wins the race."
+    },
+    {
+      "kind": "point",
+      "title": "King in front of the pawn",
+      "tag": "ENDING 4",
+      "big": "4",
+      "body": "With king and pawn against king, lead with your king, not your pawn. The king clears the way.",
+      "note": "Learn the opposition: kings facing each other, one square between. The side not to move often loses ground."
+    },
+    {
+      "kind": "point",
+      "title": "The Philidor draw",
+      "tag": "ENDING 5",
+      "big": "5",
+      "body": "A pawn down with rooks? Keep your king in front of the pawn and your rook on your third row, so their king can't come forward.",
+      "note": "When the pawn steps onto that row, send your rook to the far end and check from behind."
+    },
+    {
+      "kind": "cta",
+      "title": "Every ending you saved",
+      "title2": "is part of the climb.",
+      "sub": "Your whole rating history, on one print.",
+      "design": "climb"
+    }
+  ]
+}
